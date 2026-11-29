@@ -1,0 +1,17 @@
+<aside class="callout callout--info guide-feedback" id="guide-feedback-callout" data-guide-feedback>
+  <div class="callout__icon" aria-hidden="true">{%- include "design-system/icon.html", icon: "hugeicons:information-circle" -%}</div>
+  <div class="callout__content prose">
+    <strong class="callout__title">Did this guide work for you?</strong>
+    <p>Email apps change their menus and buttons over time. If these steps didn't match what you see, tap below to flag this guide for review.</p>
+    <div class="guide-feedback__actions">
+      <button
+        type="button"
+        class="btn btn--secondary btn--sm guide-feedback__btn"
+        command="--report-guide"
+        commandfor="guide-feedback-callout"
+        data-guide-report-btn
+      >Report outdated guide</button>
+    </div>
+    <p class="guide-feedback__status" role="status" data-guide-feedback-status></p>
+  </div>
+</aside>

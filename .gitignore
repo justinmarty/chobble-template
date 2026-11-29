@@ -177,3 +177,10 @@ src/assets/icons/iconify/test/
 
 # cpd.test.js writes its report fixture here
 test/unit/scripts/.cpd-report-fixture/
+
+# Local WordPress XML export
+_wp-export/
+
+# Cloudflare Wrangler local state & secrets
+.wrangler/
+.dev.vars

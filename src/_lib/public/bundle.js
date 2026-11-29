@@ -9,10 +9,14 @@ import "instant.page";
 import { onReady } from "#public/utils/on-ready.js";
 import "#public/ui/autosizes.js";
 import { initGallery } from "#public/ui/gallery.js";
+import { initGuideFeedback } from "#public/ui/guide-feedback.js";
 import { initImagePopup } from "#public/ui/image-popup.js";
 import { initNavDropdown } from "#public/ui/nav-dropdown.js";
+import { initProviderFilter } from "#public/ui/provider-filter.js";
+import { initProviderRequest } from "#public/ui/provider-request.js";
 import "#public/ui/scroll-fade.js";
 import { initSearch } from "#public/ui/search.js";
+import { initSenderParam } from "#public/ui/sender-param.js";
 import "#public/ui/site-menu.js";
 import "#public/ui/slider.js";
 import "#public/ui/decrypt-text.js";
@@ -26,6 +30,10 @@ import "#public/theme/theme-switcher.js";
 /* jscpd:ignore-end */
 
 onReady(initGallery);
+onReady(initGuideFeedback);
 onReady(initImagePopup);
 onReady(initNavDropdown);
+onReady(initProviderFilter);
+onReady(initProviderRequest);
 onReady(initSearch);
+onReady(initSenderParam);

@@ -1,6 +1,14 @@
 {%- comment -%}
-  You might want to add your own scripts / stylesheets / etc to the <head> of
-  your site - replace this content with those if you do. If you're using this
-  template via chobble-client, you'll need to make an _includes folder which
-  that file can live in.
+  Head metadata and production-gated third-party scripts (Google AdSense and
+  optional Cloudflare Web Analytics). External script tags are emitted only when
+  env.enableExternalScripts is true so local builds and a11y checks stay offline.
 {%- endcomment -%}
+{%- if config.adsense_publisher_id -%}
+  <meta name="google-adsense-account" content="{{ config.adsense_publisher_id }}">
+  {%- if env.enableExternalScripts -%}
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ config.adsense_publisher_id }}" crossorigin="anonymous"></script>
+  {%- endif -%}
+{%- endif -%}
+{%- if config.cloudflare_analytics_token and env.enableExternalScripts -%}
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ config.cloudflare_analytics_token }}"}'></script>
+{%- endif -%}

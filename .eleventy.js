@@ -68,7 +68,8 @@ export default async function (eleventyConfig) {
     .addPassthroughCopy("src/assets")
     .addPassthroughCopy("src/files")
     .addPassthroughCopy("src/images")
-    .addPassthroughCopy({ "src/assets/favicon/*": "/" });
+    .addPassthroughCopy({ "src/assets/favicon/*": "/" })
+    .addPassthroughCopy({ "src/assets/root/*": "/" });
 
   // Static analysis: validates template collection references before build
   configureCollectionValidation(eleventyConfig);

@@ -2,4 +2,6 @@
 name: Footer Content
 ---
 
-An example informational site built from the template
+Whitelist.Guide provides a central, regularly-updated reference you can use to help ensure messages you want to receive arrive in your inbox.
+
+[For Email Senders](/senders/) · [Privacy Policy](/privacy-policy/)

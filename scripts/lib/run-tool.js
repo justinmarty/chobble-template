@@ -12,7 +12,12 @@ import { ROOT_DIR } from "#lib/paths.js";
  * @returns {{ status: number, stdout: string | Buffer | null, stderr: string | Buffer | null }}
  */
 const spawnChecked = (command, args, options) => {
-  const result = spawnSync(command, args, { cwd: ROOT_DIR, ...options });
+  const useWinShell = process.platform === "win32" && command === "npx";
+  const result = spawnSync(command, args, {
+    cwd: ROOT_DIR,
+    ...(useWinShell ? { shell: true } : {}),
+    ...options,
+  });
   if (result.error) {
     throw new Error(`Failed to run ${command}: ${result.error.message}`);
   }

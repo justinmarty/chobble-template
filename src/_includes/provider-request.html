@@ -1,0 +1,47 @@
+<form class="provider-request" data-provider-request novalidate>
+  <label class="provider-request__label" for="provider-request-input">
+    What email provider or domain do you use?
+  </label>
+  <p class="provider-request__hint" id="provider-request-hint">
+    Enter the service name (e.g. Fastmail, Hey) or domain (e.g. <code>proton.me</code>) and we will add a guide.
+  </p>
+  <div class="provider-request__hp" aria-hidden="true">
+    <label for="provider-request-website">Website</label>
+    <input
+      id="provider-request-website"
+      name="website"
+      type="text"
+      tabindex="-1"
+      autocomplete="off"
+    >
+  </div>
+  <div class="provider-request__row">
+    <input
+      id="provider-request-input"
+      name="provider"
+      type="text"
+      class="provider-request__input"
+      placeholder="e.g. Fastmail or hey.com"
+      required
+      minlength="2"
+      maxlength="120"
+      pattern=".*\S.*"
+      autocorrect="off"
+      autocapitalize="none"
+      spellcheck="false"
+      enterkeyhint="send"
+      aria-invalid="false"
+      aria-describedby="provider-request-hint"
+      data-hint="provider-request-hint"
+      data-error="provider-request-error"
+      data-provider-request-input
+    >
+    <button
+      type="submit"
+      class="provider-request__btn"
+      data-provider-request-submit
+    >Submit provider</button>
+  </div>
+  <p class="provider-request__error" id="provider-request-error"></p>
+  <p class="provider-request__status" role="status" data-provider-request-status></p>
+</form>

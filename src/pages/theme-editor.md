@@ -1,5 +1,6 @@
 ---
 name: Theme Editor
+no_index: true
 blocks:
   - type: markdown
     content: |

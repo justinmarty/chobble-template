@@ -9,4 +9,6 @@
   <a class="site-logo" href="{{ pageLanguage.home_url }}">
     <img src="{{ site.logo }}" alt="{{ site.name }}" loading="eager" eleventy:ignore>
   </a>
+{%- else -%}
+  <a class="site-brand" href="{{ pageLanguage.home_url }}">Whitelist.Guide</a>
 {%- endif -%}

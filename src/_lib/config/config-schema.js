@@ -145,6 +145,18 @@ const CONFIG_SCHEMA = {
     description:
       "Where `npm run fetch-reviews` collects reviews from: `google_business_id` (a Google Maps place ID), `facebook_page_url`, and `trustpilot_url`. Leave a source out to skip it.",
   },
+  adsense_publisher_id: {
+    type: "string",
+    default: null,
+    description:
+      "Google AdSense publisher ID (e.g. `ca-pub-...`); renders the account meta tag and, on production builds, the Auto Ads script.",
+  },
+  cloudflare_analytics_token: {
+    type: "string",
+    default: null,
+    description:
+      "Cloudflare Web Analytics site token; renders the beacon script on production builds when not injected automatically by Cloudflare.",
+  },
   disable_liquid_cache: {
     type: "boolean",
     default: false,

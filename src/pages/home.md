@@ -1,67 +1,155 @@
 ---
-name: Home
-meta_title: Chobble Template
-meta_description: A static-site template for informational and marketing sites, built from composable content blocks.
+name: Find Your Email Provider
+meta_title: Whitelist Guide - Email white list and safe sender guide
+meta_description: Search or select your email service below for step-by-step
+  instructions on keeping important emails out of your spam folder.
 permalink: /
 eleventyNavigation:
-  key: Home
+  key: View all guides
   order: 1
 blocks:
   - type: hero
-    content: |
-      # A static-site template for informational sites
+    compact: true
+    content: >-
+      # Find Your Email Provider
 
-      Build small, fast, accessible marketing and informational sites from composable content blocks - written in YAML, rendered by Eleventy, deployed as a static artifact.
-    buttons:
-      - text: Explore the blocks
-        href: /blocks/
-        variant: primary
-        size: lg
-      - text: How it works
-        href: /how-it-works/
-        variant: secondary
-        size: lg
-  - type: features
-    intro_content: |
-      ## What's in the box
+
+      Search or select your email service below for step-by-step instructions
+      on keeping important emails out of your spam folder.
+  - type: include
+    file: sender-banner.html
+  - type: include
+    file: provider-filter.html
+  - type: image-cards
+    reveal: false
     items:
-      - icon: "hugeicons:cube"
-        name: Content blocks
-        description: Pages are YAML lists of typed blocks - heroes, FAQs, callouts, image cards - validated at build time with loud errors.
-      - icon: "hugeicons:global"
-        name: Multi-language
-        description: Publish the same page in more than one language, with hreflang tags and a footer language switcher.
-      - icon: "hugeicons:paint-brush-01"
-        name: Themeable
-        description: CSS custom properties throughout, with a visual theme editor and exportable theme files.
-      - icon: "hugeicons:rocket"
-        name: Static output
-        description: One command builds the whole site to a deployable directory - no servers, no database, nothing to patch.
-      - icon: "hugeicons:note-edit"
-        name: Visual editing
-        description: A generated PagesCMS config lets site owners edit pages and blocks in the browser, without touching YAML.
-      - icon: "hugeicons:shopping-cart-01"
-        name: Quotes, not checkouts
-        description: Products carry add-to-quote buttons, and visitors send their quote - hire dates and an estimated price included - to your inbox.
-  - type: markdown
-    content: |
-      ## Quick start
-
-      ```bash
-      npm install          # install dependencies
-      npm run serve        # dev server with hot reload
-      npm run build        # build to _site/ (includes the internal link check)
-      ```
-
-      Starting a new site? The [installation guide](/guide/getting-started/installation/)
-      covers forking the template, configuration, and deployment.
-  - type: cta
-    content: |
-      ## This site is its own documentation
-
-      Every page here is built from the template's blocks. Read the guides for setup, configuration, and deployment - or open any page's source file to see exactly how it's made.
-    button:
-      text: Read the guides
-      href: /guide/
-      size: lg
+      - image: providers/aol-mail.png
+        name: Aol Mail
+        link: /aol/
+      - image: providers/at-t-yahoo-email.png
+        name: AT&T Yahoo Email
+        link: /yahoo/
+      - image: providers/bell-canada-mail.png
+        name: Bell Canada Mail
+        link: /bell-canada/
+      - image: providers/bt-mail.jpg
+        name: BT Mail
+        link: /bt-email/
+      - image: providers/centurylink-email.png
+        name: CenturyLink Email
+        link: /centurylink/
+      - image: providers/charter-mail.jpg
+        name: Charter Mail
+        link: /charter/
+      - image: providers/comcast-xfinity-mail.png
+        name: Comcast Xfinity Mail
+        link: /xfinity/
+      - image: providers/cox-webmail.jpg
+        name: Cox WebMail
+        link: /cox/
+      - image: providers/dreamhost-webmail.jpg
+        name: Dreamhost Webmail
+        link: /dreamhost/
+      - image: providers/earthlink-webmail.png
+        name: Earthlink Webmail
+        link: /earthlink/
+      - image: providers/fastmail-mail.png
+        name: Fastmail Mail
+        link: /fastmail/
+      - image: providers/godaddy-workspace-email.png
+        name: GoDaddy Workspace Email
+        link: /godaddy/
+      - image: providers/gmail-email.png
+        name: Gmail Email
+        link: /gmail/
+      - image: providers/hevanet-webmail.png
+        name: Hevanet Webmail
+        link: /hevanet/
+      - image: providers/hotmail.png
+        name: Hotmail
+        link: /outlook/
+      - image: providers/icloud-mail.png
+        name: iCloud mail
+        link: /icloud/
+      - image: providers/iinet-webmail.png
+        name: iiNet Webmail
+        link: /iinet/
+      - image: providers/juno-webmail.png
+        name: Juno WebMail
+        link: /juno/
+      - image: providers/mail-com.png
+        name: Mail.com
+        link: /mail-com/
+      - image: providers/msn-hotmail.jpg
+        name: MSN (Hotmail)
+        link: /outlook/
+      - image: providers/optimum-email.png
+        name: Optimum Email
+        link: /optimum/
+      - image: providers/outlook-live-mail-hotmail.png
+        name: Outlook (Live Mail, Hotmail)
+        link: /outlook/
+      - image: providers/outlook-2007-windows-mac.png
+        name: Outlook 2007 Windows & Mac
+        link: /outlook2007/
+      - image: providers/outlook-for-ios.jpg
+        name: Outlook for iOS
+        link: /outlook-ios/
+      - image: providers/penteldata-ptd-webmail.jpg
+        name: PenTelData (PTD) Webmail
+        link: /ptd/
+      - image: providers/the-phone-co-op.png
+        name: The Phone Co-Op
+        link: /phone-co-op/
+      - image: providers/private-email-by-namecheap.jpg
+        name: Private Email by Namecheap
+        link: /private-email/
+      - image: providers/protonmail.png
+        name: ProtonMail
+        link: /protonmail/
+      - image: providers/reagan-email.jpg
+        name: Reagan Email
+        link: /reagan/
+      - image: providers/sbc-global-mail.png
+        name: SBC Global mail
+        link: /yahoo/
+      - image: providers/seznam-email.png
+        name: Seznam Email
+        link: /seznam-en/
+      - image: providers/shaw-webmail.png
+        name: Shaw Webmail
+        link: /shaw/
+      - image: providers/sonic-webmail.jpg
+        name: Sonic Webmail
+        link: /sonic/
+      - image: providers/spectrum-webmail.png
+        name: Spectrum webmail
+        link: /charter/
+      - image: providers/talktalk-mail.png
+        name: TalkTalk Mail
+        link: /talktalk/
+      - image: providers/telus-webmail.jpg
+        name: Telus Webmail
+        link: /gmail/
+      - image: providers/thunderbird.jpg
+        name: Thunderbird
+        link: /thunderbird/
+      - image: providers/windstream.png
+        name: Windstream
+        link: /windstream/
+      - image: providers/xfinity-connect-mail.png
+        name: Xfinity Connect Mail
+        link: /xfinity/
+      - image: providers/yahoo-mail.png
+        name: Yahoo mail
+        link: /yahoo/
+      - image: providers/zimbra-mail.png
+        name: Zimbra mail
+        link: /zimbra/
+      - image: providers/zoho-email.png
+        name: Zoho Email
+        link: /zoho/
+      - image: providers/other.png
+        name: Other
+        link: /other/
 ---

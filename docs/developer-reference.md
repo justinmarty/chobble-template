@@ -16,8 +16,8 @@ Selected site-building commands from [package.json](../package.json). See [verif
 
 | Command | Package Script |
 | --- | --- |
-| `npm run serve` | `rm -rf _site && node scripts/eleventy-build.js --serve --incremental` |
-| `npm run build` | `rm -rf _site && node scripts/eleventy-build.js && npm run check:links` |
+| `npm run serve` | `node -e "fs.rmSync('_site',{recursive:true,force:true})" && node scripts/eleventy-build.js --serve --incremental` |
+| `npm run build` | `node -e "fs.rmSync('_site',{recursive:true,force:true})" && node scripts/eleventy-build.js && npm run check:links` |
 | `npm run customise-cms` | `node scripts/customise-cms/index.js` |
 | `npm run check:links` | `node scripts/check-internal-links.js _site` |
 | `npm run check:a11y` | `node scripts/check-accessibility.js _site` |
@@ -94,6 +94,8 @@ Every setting [config.json](../src/_data/config.json) accepts, from the [config 
 | `botpoison_public_key` | `string` | `null` | Any | \[Botpoison\](https://botpoison.com/) public key; when set, contact forms solve a spam challenge before they submit. |
 | `currency` | `string` | `"GBP"` | Any | \[ISO 4217\](https://en.wikipedia.org/wiki/ISO\_4217) code of the currency product prices are in, e.g. \`GBP\`, \`EUR\`, \`USD\`. |
 | `review_sources` | `object` | `{}` | Any | Where \`npm run fetch-reviews\` collects reviews from: \`google\_business\_id\` (a Google Maps place ID), \`facebook\_page\_url\`, and \`trustpilot\_url\`. Leave a source out to skip it. |
+| `adsense_publisher_id` | `string` | `null` | Any | Google AdSense publisher ID (e.g. \`ca-pub-...\`); renders the account meta tag and, on production builds, the Auto Ads script. |
+| `cloudflare_analytics_token` | `string` | `null` | Any | Cloudflare Web Analytics site token; renders the beacon script on production builds when not injected automatically by Cloudflare. |
 | `disable_liquid_cache` | `boolean` | `false` | Any | Turn off Liquid template caching while debugging templates. |
 
 ## Content And Layouts
