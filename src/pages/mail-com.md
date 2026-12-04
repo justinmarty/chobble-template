@@ -1,130 +1,120 @@
 ---
-name: How to whitelist in Mail.com (updated for 2021)
-meta_title: How to whitelist in Mail.com (updated for 2021)
-meta_description: Email is an essential communication tool and nearly everyone
-  has an email address (or 12), but it's ubiquitous nature makes it a popular
-  target for...
+name: How to whitelist in Mail.com (updated for 2026)
+meta_title: How to whitelist in Mail.com (updated for 2026)
+meta_description: Learn how to whitelist a sender in Mail.com and GMX using your Allowlist, Filter Rules, Contacts, Blocklist checks, and Not Spam for your inbox.
 permalink: /mail-com/
 blocks:
   - type: include
     file: sender-banner.html
   - type: split-html
     compact: true
-    content: >-
-      # How to whitelist in Mail.com (updated for 2021)
+    content: |
+      # How to whitelist in Mail.com (updated for 2026)
 
+      Mail.com (including `@mail.com`, `@email.com`, and `@usa.com` addresses, as well as sister service **GMX** at `@gmx.com`, `@gmx.net`, and `@gmx.de`, which uses the same webmail menus) automatically screens incoming mail for spam, which can occasionally move wanted messages to your **Spam** folder. Adding a trusted sender to your **Allowlist** (formerly called **Whitelist**) is the main way to keep their emails in your inbox.
 
-      Email is an essential communication tool and nearly everyone has an email
-      address (or 12), but it's ubiquitous nature makes it a popular target for
-      unsolicited marketing messages, also known as **spam**. To combat this,
-      email providers utilize sophisticated filters that attempt to sort the
-      legitimate email
-      ([ham](https://cwiki.apache.org/confluence/display/SPAMASSASSIN/Ham)) from
-      the unwanted messages (spam).
-
-
-      Spam filtering is an excellent tool email providers use to help manage the
-      unending flow of unwanted email messages sent every day. Often, this
-      process happens silently behind the scenes, but the process can become
-      very apparent when you don’t receive a message you need. As good as spam
-      filters are, mistakes can be made. When that happens, you have some tools
-      to correct the mistake.
-
-
-      To keep your inbox clean from unwanted emails and to help protect you
-      against malicious messages, Mail.com has various spam-fighting methods. If
-      you’re not receiving email from certain senders, you'll first want to
-      check your spam folder for those messages and mark them as "not spam" if
-      you find them there. Next, you can add the email address of the sender to
-      your Mail.com email account’s white list (or safelist). Below, we'll
-      detail the steps for your Mail.com Email account to help keep the email
-      you want out of spam.
-    figure_html: <nav class="table-of-contents" data-toc-levels="2,3"><h2
-      class="toc-title">On this page</h2></nav>
+      Follow the steps below **on a computer** or **in the mail.com Mail app** so messages from <strong data-sender-placeholder>the sender's email address</strong> reach your inbox. Adding the sender to your **Allowlist** is the strongest general safeguard, unless a custom **Filter Rule** overrides it.
+    figure_html: <nav class="table-of-contents" data-toc-levels="2,3"><h2 class="toc-title">On this page</h2></nav>
   - type: markdown
     compact: true
-    content: >-
-      ## Mark message as not spam
+    content: |
+      ## Add the sender to your Allowlist ⭐
 
+      Senders and domains on your **Allowlist** (formerly **Whitelist**, supporting up to 5,000 entries) bypass Mail.com's automatic spam filter and go straight to your inbox. Adding an address to your **Allowlist** also removes it from your **Blocklist** automatically.
 
-      Mail.com utilizes a "personal spam filter" that you can train separately
-      to handle your email the way you want. When you first use your mail.com
-      mailbox, your personal spam filter is empty. Your personal spam filter is
-      not trained until you click **Spam** or **Not Spam** to move incorrectly
-      routed e-mail messages into the Spam or the Inbox folder. The same occurs
-      if you move e-mails to the Spam folder or the Inbox folder by drag & drop
-      or using the **Move** button.
+      ### On a computer 💻
 
+      Mail.com only lets you edit your Allowlist on a computer (not in the **mail.com Mail** mobile app).
 
-      To mark a message as **not spam**:
-
-
-      1. [Log in](https://www.mail.com/) to your Mail.com email account from a
-      desktop/laptop computer
-
-      2. Select **E-mail** from the top navigation
-
-      3. Select **Spam** from the left menu
-
-      If **Spam** isn't visible, select **Display additional folders** first
-
-         ![Screen shot of the Mail.com email navigation menu](/images/guides/mail-com-1-mailcom-v3.png)
-      4. Find and **open the desired email**
-
-      5. Select the **Not spam** button at the top
-
-         ![Screen shot of the Mail.com 'not spam' button](/images/guides/mail-com-2-screenshot-2021-01-17-at-11-25-54-am.png)
-
-      The message will be moved to your inbox and the sender will be marked as
-      safe. To white list a sender preemptively, that is, before one of their
-      messages end up in spam, use the white list method below.
+      1. Open [Mail.com](https://www.mail.com/) on your computer and sign in
+      2. Click the **E-mail** tab in the top navigation
+      3. Click **Settings** (the wrench icon) at the bottom of the left menu
+      4. Under **Security**, click **Allowlist**
+      5. Enter <strong data-sender-placeholder>the sender's email address</strong> (or a domain such as `example.com`)
+      6. Click **Save**
   - type: markdown
     compact: true
-    content: >-
-      ## Add a sender to the white list
+    content: |
+      ## Create or check a Filter Rule ⚙️
 
+      Mail.com runs custom **Filter Rules** before checking your **Allowlist** and **Blocklist**. Create a filter rule to route matching emails straight to your **Inbox**, or check existing rules if messages from an allowed sender are still moved elsewhere.
 
-      Email senders added to your Mail.com white list are treated as trustworthy
-      by the spam filter, so messages from senders on your white list are never
-      sent to the spam folder.
+      ### On a computer 💻
 
+      Filter Rules are only available in Mail.com on a computer (not in the mobile app).
 
-      1. [Log in](https://www.mail.com/) to your Mail.com email account from a
-      desktop/laptop computer
-
-      2. Select **E-mail** from the top navigation
-
-      3. Select **Settings**
-
-      4. From the left-side navigation menu, under **Security**, select
-      **Whitelist**
-
-      5. In the E-mail/domain field, **enter the email address** of the sender
-      you want to white list
-
-      6. Select **Save**
-
-         ![Screen shot of the Mail.com white list settings](/images/guides/mail-com-3-screenshot-2021-01-17-at-11-30-16-am.png)
+      1. Open [Mail.com](https://www.mail.com/) on your computer and click the **E-mail** tab
+      2. Click **Settings** (the wrench icon) in the left menu
+      3. Click **Filter Rules**, then click **Create Personal Filter Rules**
+      4. Set the condition so **Sender** contains <strong data-sender-placeholder>the sender's email address</strong> (or `example.com`)
+      5. Choose the action to move the email to **Inbox**
+      6. Click **Create Filter Rule** to save
   - type: markdown
     compact: true
-    content: >-
-      ## For more help
+    content: |
+      ## Add the sender to your Contacts 👤
 
+      Mail.com automatically treats email addresses saved in your **Contacts** as trustworthy so future messages arrive in your inbox.
 
-      **Receiving**
+      ### On a computer 💻
 
+      1. Open [Mail.com](https://www.mail.com/) on your computer
+      2. Click **Contacts** in the top navigation bar
+      3. Click **New Contact**
+      4. Enter the sender's name and <strong data-sender-placeholder>the sender's email address</strong>
+      5. Click **Save**
 
-      If you need more help **receiving email messages** as a Mail.com user,
-      visit the [Mail.com customer support
-      site](https://support.mail.com/email/index.html).
+      ### In the mail.com Mail app 📱
 
+      1. Open the **mail.com Mail** app on your phone or tablet
+      2. Open the app menu
+      3. Tap **Settings**, then tap **Account Information**
+      4. On Android, turn on **Synchronize address book**
+      5. Save the sender in your device's **Contacts** app
 
-      **Sending**
+      *Tip:* You can also open an email from the sender in the app, tap their address, and save <strong data-sender-placeholder>the sender's email address</strong> to your contacts.
+  - type: markdown
+    compact: true
+    content: |
+      ## Check your Blocklist ⛔
 
+      If emails from a trusted sender never arrive or go straight to **Spam**, check that their address or domain was not added to your **Blocklist** by mistake.
 
-      If you’re an **email sender** having trouble sending email to Mail.com
-      users, visit the [Mail.com Postmaster
-      site](https://postmaster.mail.com/en).
+      ### On a computer 💻
+
+      1. Open [Mail.com](https://www.mail.com/) on your computer and click the **E-mail** tab
+      2. Click **Settings** (the wrench icon) in the left menu
+      3. Under **Security**, click **Blocklist**
+      4. Look for <strong data-sender-placeholder>the sender's email address</strong> or their domain and remove it if listed
+      5. Click **Save**
+  - type: markdown
+    compact: true
+    content: |
+      ## Mark an email as Not Spam ✅
+
+      If a wanted email already landed in **Spam**, marking it as **Not Spam** moves it back to your inbox and trains Mail.com's personal spam filter for future messages.
+
+      ### On a computer 💻
+
+      1. Open [Mail.com](https://www.mail.com/) on your computer and click the **E-mail** tab
+      2. Click **Spam** in the left folder list (click **Display additional folders** first if **Spam** is hidden)
+      3. Open the email you want to keep
+      4. Click **Not Spam** in the toolbar at the top (or drag the email to **Inbox**)
+
+      ### In the mail.com Mail app 📱
+
+      1. Open the **mail.com Mail** app on your phone or tablet
+      2. Open the **Mail** folder menu and tap **Spam**
+      3. Open the email you want to keep
+      4. Tap **Not spam** or move the message back to your **Inbox**
+  - type: markdown
+    compact: true
+    content: |
+      ## For more help 🤔
+
+      **Receiving emails:** Visit [Mail.com Support](https://support.mail.com/email/index.html) for more guidance on Allowlist settings and spam filtering.
+
+      **Sending emails:** If you send emails to Mail.com users and need delivery guidance, visit [Mail.com Postmaster](https://postmaster.mail.com/).
   - type: snippet
     reference: guide-feedback
 ---

@@ -1,136 +1,112 @@
 ---
-name: How to white list in Cox Email
-meta_title: How to white list in Cox Email
-meta_description: If you're using email from Cox Communications and not
-  receiving email from certain senders, you may want to check your spam folder
-  and add the sender's...
+name: How to whitelist in Cox Email (updated for 2026)
+meta_title: How to whitelist in Cox Email (updated for 2026)
+meta_description: Learn how to whitelist a sender in Cox Email (now hosted on Yahoo Mail) using Contacts, Not Spam, filters, and blocked addresses for your inbox.
 permalink: /cox/
 blocks:
   - type: include
     file: sender-banner.html
   - type: split-html
     compact: true
-    content: >-
-      # How to white list in Cox Email
+    content: |
+      # How to whitelist in Cox Email (updated for 2026)
 
+      Cox Communications transitioned all `@cox.net` email accounts to **Yahoo Mail**, so the old `myemail.cox.net` site is retired and Yahoo Mail now manages your inbox and spam filtering. Adding a trusted sender to your allowlist (often called a whitelist or safe sender setting) helps keep their emails out of your **Spam** folder.
 
-      If you're using email from Cox Communications and not receiving email from
-      certain senders, you may want to check your spam folder and add the
-      sender's email address to your email account's white list (or safelist),
-      check blocked senders, and check your filter settings. Spam filtering is
-      an excellent tool email providers use to help manage the unending flow of
-      unwanted email messages sent every day. Often, this process happens
-      silently behind the scenes, but the process can become very apparent when
-      you don’t receive a message you need. To keep your inbox clean from
-      unwanted emails and to help protect you against malicious messages, Cox
-      Email has various spam-fighting methods. Here we cover the things you can
-      do in your Cox Email account to help keep the email you want out of spam.
-    figure_html: <nav class="table-of-contents" data-toc-levels="2,3"><h2
-      class="toc-title">On this page</h2></nav>
+      Follow the steps below **on a computer** or **in the Yahoo Mail mobile app** using your full `@cox.net` email address so messages from <strong data-sender-placeholder>the sender's email address</strong> reach your inbox. Because Yahoo Mail does not have a separate Safe Senders list, adding the sender to **Contacts** and marking messages as **Not Spam** are the strongest options.
+    figure_html: <nav class="table-of-contents" data-toc-levels="2,3"><h2 class="toc-title">On this page</h2></nav>
   - type: markdown
     compact: true
-    content: >-
-      ## Mark legitimate email as Not Spam
+    content: |
+      ## Add the sender to your Contacts 👤
 
+      Saving a sender to your Yahoo **Contacts** is the strongest everyday way to show Yahoo Mail that you trust messages sent to your `@cox.net` address.
 
-      If you're not getting email you're expecting in your inbox, the first
-      thing is to check your **Spam folder**. If you find messages in your Spam
-      folder that shouldn't be there, you can mark them as **not spam** to help
-      teach the Cox Webmail spam filtering software that you think that type of
-      message is legitimate. To mark a message as **not spam**:
+      ### On a computer 💻
 
+      1. Open [Yahoo Mail](https://mail.yahoo.com/) on your computer and sign in with your full `@cox.net` email address and password
+      2. Click the **Contacts** card icon in the toolbar on the right side of the screen
+      3. Click **Add a new contact**
+      4. Enter the sender's name and <strong data-sender-placeholder>the sender's email address</strong>
+      5. Click **Save**
 
-      1. Sign into your [Cox Webmail account](http://myemail.cox.net/) on a
-      computer
+      ### In the Yahoo Mail mobile app 📱
 
-      2. Select the **WebMail Inbox**
-
-      3. Select your **Spam** folder
-
-      4. Find and select the <strong data-sender-placeholder>desired</strong>
-      message
-
-      5. Select the **Not Spam** button If you don't see a **not spam** button,
-      select the menu in the email message (three dot/line menu), then select
-      **not spam**.
-
-
-      You should check your spam folder routinely for legitimate messages as
-      your spam folder is emptied regularly. Marking a message as **not spam**
-      won't guarantee that future messages from that sender won't be marked as
-      spam, but the more you do it, the more likely it will be that the message
-      will be delivered to your inbox. For more surefire ways, see the other
-      options below.
+      1. Open the **Yahoo Mail** app on your phone or tablet (signed in with your `@cox.net` email address)
+      2. Open an email from the sender
+      3. Tap the sender's name or profile icon at the top of the message
+      4. Tap **Add to Contacts**
+      5. Tap **Save**
   - type: markdown
     compact: true
-    content: >-
-      ## Add sender to Exceptions List
+    content: |
+      ## Mark an email as Not Spam ✅
 
+      If a wanted email has already landed in your **Spam** folder, marking it as **Not Spam** moves it back to your inbox and teaches Yahoo Mail's filter to trust future messages from that sender.
 
-      In your Cox WebMail preferences, you'll find a blocked senders list that
-      shows the senders or domains you've blocked (if any) from sending you
-      messages. In the same place, you can enter single email addresses or
-      entire domains (e.g. *domain.com)* that you allow to send you email.
-      Essentially, this is Cox Mail's version of a white list (or safelist).
+      ### On a computer 💻
 
+      1. Open [Yahoo Mail](https://mail.yahoo.com/) on your computer (signed in with your `@cox.net` email address)
+      2. Click **Spam** in the left folder list
+      3. Select or open the email you want to keep
+      4. Click **Not Spam** in the toolbar at the top
 
-      1. **Sign in** to your [Cox Webmail account](http://myemail.cox.net/) on a
-      computer
+      ### In the Yahoo Mail mobile app 📱
 
-      2. Go to the **WebMail Inbox**
-
-      3. Select **Preferences**
-
-      4. Under **General Email Preferences**, select **Blocked Senders**
-
-      5. Enter <strong data-sender-placeholder>the sender or domain you want to
-      allow</strong> in the **Exceptions List**.
-
-      6. Select **Add**
-
-      7. Select **Save**
+      1. Open the **Yahoo Mail** app on your phone or tablet
+      2. Open the folder menu and tap **Spam**
+      3. Open the email you want to keep
+      4. Tap the **More** three-dot icon (or the move icon) and tap **Not Spam** (or move it to **Inbox**)
   - type: markdown
     compact: true
-    content: >-
-      ## Send spam to your inbox
+    content: |
+      ## Create a filter to sort trusted emails ⚙️
 
+      Custom **Filters** automatically route incoming emails from a specific address or domain (such as `@example.com`) straight into your **Inbox**. **Important:** Yahoo Mail runs its automatic spam check before custom filters run, so a filter cannot pull an email out of your **Spam** folder on its own—add the sender to **Contacts** and mark messages as **Not Spam** first.
 
-      If you've tried all the above but the messages you want are still landing
-      in your spam folder, you can modify the way Cox handles spam by changing
-      your preferences for spam emails to have them *marked* as spam, but still
-      delivered to your inbox.
+      ### On a computer 💻
 
+      Yahoo Mail only lets you create or edit filters on a computer (not in the Yahoo Mail mobile app).
 
-      1. **Sign in** to your [Cox Webmail account](http://myemail.cox.net/) on a
-      computer
-
-      2. Select the **gear** ⚙ icon in the top right, then **Settings**
-
-      3. On the left, select **Inbox** (if not already expanded) then select
-      **Spam settings**
-
-      4. Select the **Mark as Spam and deliver to Inbox** option
-
-      5. Select **Save**
+      1. Open [Yahoo Mail](https://mail.yahoo.com/) on your computer (signed in with your `@cox.net` email address)
+      2. Click the **Settings** gear icon in the top-right corner and click **More Settings**
+      3. Click **Filters** in the left menu
+      4. Click **Add new filters**
+      5. Give the filter a name, set the **From** rule to **contains**, and enter <strong data-sender-placeholder>the sender's email address</strong> (or `@example.com` for an entire domain)
+      6. Under **Choose a folder to move to**, select **Inbox**
+      7. Click **Save**
   - type: markdown
     compact: true
-    content: >-
-      ## For more help
+    content: |
+      ## Check your Blocked addresses list ⛔
 
+      If emails from a trusted sender never show up in your inbox or your **Spam** folder, check that their address was not added to your **Blocked addresses** list by mistake.
 
-      **Receiving**
+      ### On a computer 💻
 
+      Blocked-address settings are only available on a computer (not in the Yahoo Mail mobile app).
 
-      If you need more help **receiving email messages** as a Cox Email user,
-      visit their [support
-      site](https://www.cox.com/residential/support/home.html).
+      1. Open [Yahoo Mail](https://mail.yahoo.com/) on your computer (signed in with your `@cox.net` email address)
+      2. Click the **Settings** gear icon in the top-right corner and click **More Settings**
+      3. Click **Security and privacy** in the left menu
+      4. Under **Blocked addresses**, look for <strong data-sender-placeholder>the sender's email address</strong>
+      5. If you see it listed, click the **Remove** trash can icon next to it
+  - type: markdown
+    compact: true
+    content: |
+      ## Similar guides 📚
 
+      Because Cox Email accounts now run on Yahoo Mail, you can also check our main Yahoo Mail guide:
 
-      **Sending**
+      - [How to whitelist in Yahoo Mail](/yahoo/)
+  - type: markdown
+    compact: true
+    content: |
+      ## For more help 🤔
 
+      **Receiving emails:** For help with your `@cox.net` transition or Yahoo Mail settings, visit [Cox Email Transition Support](https://www.cox.com/residential/support/coxnet-email-transitioning-to-yahoo.html) or [Yahoo Mail Help](https://help.yahoo.com/) (see also [filters](https://help.yahoo.com/kb/SLN15994.html), [blocked addresses](https://help.yahoo.com/kb/SLN28056.html), and [missing emails](https://help.yahoo.com/kb/SLN28074.html)).
 
-      If you're an **email sender** having trouble sending email to Cox Email
-      users, visit the [Cox Email Postmaster site](http://postmaster.cox.net).
+      **Sending emails:** Because `@cox.net` mailboxes are hosted by Yahoo, senders troubleshooting delivery should visit [Yahoo Sender Hub](https://senders.yahooinc.com/) or check [Yahoo SMTP error codes](https://senders.yahooinc.com/smtp-error-codes/).
   - type: snippet
     reference: guide-feedback
 ---

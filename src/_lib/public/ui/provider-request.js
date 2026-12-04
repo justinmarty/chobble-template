@@ -2,6 +2,7 @@
  * Single-line email provider request form with post-interaction validation
  * and one-tap visual confirmation, persisted to POST /api/provider-request.
  */
+import { trackEvent } from "#public/utils/analytics.js";
 import { postJson } from "#public/utils/api.js";
 
 export const initProviderRequest = () => {
@@ -65,6 +66,7 @@ export const initProviderRequest = () => {
     syncValidation(false);
     markSubmitted(provider);
     postJson("/api/provider-request", { provider, website });
+    trackEvent("provider_request");
   };
 
   input.addEventListener("blur", () => syncValidation(true));

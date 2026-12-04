@@ -151,6 +151,12 @@ const CONFIG_SCHEMA = {
     description:
       "Google AdSense publisher ID (e.g. `ca-pub-...`); renders the account meta tag and, on production builds, the Auto Ads script.",
   },
+  ga_measurement_id: {
+    type: "string",
+    default: null,
+    description:
+      "Google Analytics 4 Measurement ID (e.g. `G-...`); renders the async Google tag with Consent Mode v2 defaults and URL PII scrubbing on production builds.",
+  },
   cloudflare_analytics_token: {
     type: "string",
     default: null,

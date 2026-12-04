@@ -25,5 +25,5 @@ Embeddable (direct params with `block: false`, used by the split-code figure):
     <div class="dots" aria-hidden="true"><span></span><span></span><span></span></div>
     <span>{{ _filename }}</span>
   </div>
-  <pre><code{% if _language %} data-language="{{ _language }}"{% endif %}>{{ _code }}</code></pre>
+  <pre><code{% if _language %} data-language="{{ _language }}"{% endif %}>{{ _code | escape }}</code></pre>
 </div>

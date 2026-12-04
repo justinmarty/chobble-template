@@ -88,6 +88,17 @@ describe("html-transform", () => {
       expect(result).not.toContain("&gt;");
     });
 
+    test("preserves escaped HTML snippets inside pre code blocks", async () => {
+      const codeHtml =
+        '<pre><code data-language="html">&lt;p&gt;&lt;a href="https://example.com"&gt;Link&lt;/a&gt;&lt;/p&gt;</code></pre>';
+      const html = `<html><body>${codeHtml}</body></html>`;
+      const result = await runRegisteredTransform(html, "index.html");
+
+      expect(result).toContain(
+        '&lt;p&gt;&lt;a href="https://example.com"&gt;Link&lt;/a&gt;&lt;/p&gt;',
+      );
+    });
+
     test("linkifies and encrypts email addresses", async () => {
       const html = "<html><body><p>Contact hello@example.com</p></body></html>";
       const result = await runRegisteredTransform(html, "index.html");

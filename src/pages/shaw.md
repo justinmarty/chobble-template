@@ -1,140 +1,89 @@
 ---
-name: How to whitelist in Shaw Webmail (updated for 2025)
-meta_title: How to whitelist in Shaw Webmail (updated for 2025)
-meta_description: Tired of important emails landing in your Shaw spam folder?
-  This guide provides simple solutions to keep your inbox clean and ensure you
-  never miss...
+name: How to whitelist in Shaw Webmail (updated for 2026)
+meta_title: How to whitelist in Shaw Webmail (updated for 2026)
+meta_description: Learn how to whitelist a sender in Shaw Webmail (Rogers together with Shaw) using Trusted Addresses, Filters, and Not Junk so emails reach your inbox.
 permalink: /shaw/
 blocks:
   - type: include
     file: sender-banner.html
   - type: split-html
     compact: true
-    content: >-
-      # How to whitelist in Shaw Webmail (updated for 2025)
+    content: |
+      # How to whitelist in Shaw Webmail (updated for 2026)
 
+      Shaw email accounts (`@shaw.ca`, now managed under **Rogers together with Shaw**) continue to sign in at **Shaw Webmail** (`webmail.shaw.ca`, powered by Zimbra) rather than Rogers' Yahoo Mail portal. Automatic spam filtering can occasionally send wanted messages to your **Junk** folder by mistake, so adding trusted senders to your allowlist (also called a whitelist or safe sender setting) helps keep them in your inbox.
 
-      Tired of important emails landing in your Shaw spam folder? This guide
-      provides simple solutions to keep your inbox clean and ensure you never
-      miss crucial messages. Learn how to adjust your Shaw Webmail settings to
-      effectively whitelist senders and manage spam filtering.
-
-
-      Here are the most effective ways to prevent emails from going to your Shaw
-      Webmail spam folder:
-
-
-      - Add senders to your Trusted Addresses/Domains list (Recommended)
-
-      - Adjust your overall spam filter settings
-
-      - Create custom email filters
-    figure_html: <nav class="table-of-contents" data-toc-levels="2,3"><h2
-      class="toc-title">On this page</h2></nav>
+      Follow the steps below **on a computer** so emails from <strong data-sender-placeholder>the sender's email address</strong> reach your inbox. Adding **Trusted Addresses** (when available in your account view) and creating an **Incoming Message Filter** are the best ways to keep wanted messages in your inbox.
+    figure_html: <nav class="table-of-contents" data-toc-levels="2,3"><h2 class="toc-title">On this page</h2></nav>
   - type: markdown
     compact: true
-    content: >-
-      ## How to Add Senders to Trusted Addresses in Shaw Webmail
+    content: |
+      ## Add the sender to Trusted Addresses ⭐
 
+      Adding an email address or domain to **Trusted Addresses** tells Shaw Webmail to trust messages from that source. Availability of the **Trusted Addresses** tab can vary depending on your account view—if you do not see it under **Preferences**, create an **Incoming Message Filter** below.
 
-      This is often the easiest and most direct way to ensure emails from
-      specific senders always reach your inbox. Adding an email address or
-      domain (e.g., example.com) to your Shaw Webmail trusted list ensures their
-      messages bypass the spam filter.
+      ### On a computer 💻
 
-
-      1. Go to [**Shaw Webmail**](https://webmail.shaw.ca/) in your web browser.
-
-      2. Select **Preferences** in the toolbar at the top of your Inbox.
-
-      3. Select **Trusted Addresses** from the menu on the left side of the
-      screen.
-
-      4. Under **Trusted Addresses / Domains**, enter the email address or
-      domain you want to whitelist.
-
-      5. Select **Add**.
-
-      6. Select **Save**.
-
-
-      ![Screenshot of Shaw Webmail trusted addresses
-      settings](/images/guides/shaw-1-shaw-settings-edited-1.jpg)
+      1. Open [Shaw Webmail](https://webmail.shaw.ca/) on your computer and sign in with your `@shaw.ca` email address and password
+      2. Click **Preferences** in the top toolbar
+      3. Click **Trusted Addresses** in the left menu *(if visible in your account)*
+      4. Under **Trusted Addresses / Domains**, enter <strong data-sender-placeholder>the sender's email address</strong> (or a domain such as `example.com`)
+      5. Click **Add**, then click **Save**
   - type: markdown
     compact: true
-    content: >-
-      ## How to Create Email Filters in Shaw Webmail
+    content: |
+      ## Create an incoming message filter ⚙️
 
+      **Incoming Message Filters** automatically route emails from a specific address or entire domain (such as `@example.com`) to your **Inbox** and are actively supported across Shaw Webmail accounts.
 
-      Email filters provide more granular control over how your messages are
-      handled.  You can create rules to ensure messages from specific senders
-      are never sent to your spam folder.
+      ### On a computer 💻
 
-
-      1. Go to [**Shaw Webmail**](https://webmail.shaw.ca/) in your web browser.
-
-      2. Log in using your **Shaw email address** and **password**.
-
-      3. Select **Preferences**, then **Filters**.
-
-      4. Select **Incoming Message Filters**.
-
-      5. Select **Create Filter**. The Add Filter window will appear.
-
-      6. Enter a descriptive name for the filter.
-
-      7. In the first dropdown, select **Any**.
-
-      8. In the second dropdown, select **From**.
-
-      9. In the middle dropdown, select **matches exactly** (Note: To whitelist
-      an entire domain, select **contains**).
-
-      10. In the field on the right, enter the email address you want to
-      whitelist.
-
-      11. To whitelist multiple email addresses, select the **+** button and
-      repeat steps 8-10.
-
-      12. Under **Perform the following actions**, select **Keep in inbox**.
-
-      13. Select **OK**.
+      1. Open [Shaw Webmail](https://webmail.shaw.ca/) on your computer and sign in
+      2. Click **Preferences** in the top toolbar, then click **Filters** in the left menu
+      3. Select **Incoming Message Filters** and click **Create Filter**
+      4. Enter a name for the filter and select **Any** in the first condition dropdown
+      5. Set the condition to **From** → **matches exactly** (or **contains** for `@example.com`) and enter <strong data-sender-placeholder>the sender's email address</strong>
+      6. Under **Perform the following actions**, choose **Keep in Inbox** (or **Move into Folder** → **Inbox**) and click **OK**
   - type: markdown
     compact: true
-    content: >-
-      ## How to Change Your Spam Filter Setting in Shaw Webmail
+    content: |
+      ## Mark an email as Not Junk ✅
 
+      If a wanted email already landed in your **Junk** folder, marking it as **Not Junk** moves it back to your inbox so you do not miss it.
 
-      This option is useful if you find that many legitimate emails are being
-      marked as spam. However, be aware that lowering your spam filter settings
-      will likely result in more spam reaching your inbox.
+      ### On a computer 💻
 
+      1. Open [Shaw Webmail](https://webmail.shaw.ca/) on your computer and sign in
+      2. Click the **Junk** folder in the left folder list
+      3. Select the email you want to keep
+      4. Click **Not Junk** in the top toolbar—or move the email back to your **Inbox**
+  - type: markdown
+    compact: true
+    content: |
+      ## About Shaw Webmail spam filter settings ⚠️
 
-      1. Go to [**Shaw Webmail**](https://webmail.shaw.ca) in your web browser.
+      Under Rogers' current Shaw Email policy, modifying spam filter sensitivity settings in Shaw Webmail (such as setting suspected spam to remain in your inbox) is **no longer supported**. All accounts use the default setting (*"Label message as SPAM and send to Junk"*).
 
-      2. Log in using your **Shaw email address** and **password**.
+      ### On a computer 💻
 
-      3. Select **Preferences** in the toolbar at the top of your Inbox.
+      1. You cannot change overall spam filter sensitivity in Shaw Webmail yourself
+      2. If your account kept a legacy setting that leaves labeled spam in your inbox and you want to restore standard **Junk** filtering, contact [Rogers Support for Shaw Email](https://www.rogers.com/support/internet/shaw-email) for a permanent reset
+  - type: markdown
+    compact: true
+    content: |
+      ## Similar guides 📚
 
-      4. Select **Spam** from the menu on the left.
+      Shaw Webmail runs on the Zimbra webmail platform. You can also check our general Zimbra guide:
 
-      5. Choose **Label messages as spam and leaving them in your inbox** to
-      have suspected Spam delivered to your inbox.
+      - [How to whitelist in Zimbra Webmail](/zimbra/)
+  - type: markdown
+    compact: true
+    content: |
+      ## For more help 🤔
 
-      6. Select **Save**.
+      **Receiving emails:** Visit [Rogers Support for Shaw Email](https://www.rogers.com/support/internet/shaw-email) for help with Shaw Webmail sign-in, filters, and spam settings.
 
-
-      ![Screenshot showing the spam mail options available in Shaw
-      Webmail](/images/guides/shaw-2-shaw-spam-options.png)
-
-
-      You can always revert to your previous spam settings if you find your
-      inbox is getting too much spam.
-
-
-      By taking these steps, you can better manage your Shaw Webmail spam filter
-      and ensure important emails always reach your inbox. For further
-      assistance, refer to Shaw's official support resources.
+      **Sending emails:** Rogers and Shaw do not publish a separate public postmaster portal. Senders troubleshooting delivery to `@shaw.ca` addresses should verify their sending configuration and consult [Rogers Support for Shaw Email](https://www.rogers.com/support/internet/shaw-email).
   - type: snippet
     reference: guide-feedback
 ---

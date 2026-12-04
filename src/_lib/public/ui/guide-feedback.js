@@ -2,6 +2,7 @@
  * One-tap visual confirmation for reporting an outdated guide,
  * persisting anonymous slug counts to POST /api/guide-report.
  */
+import { trackEvent } from "#public/utils/analytics.js";
 import { postJson } from "#public/utils/api.js";
 import { bindCustomCommand } from "#public/utils/command.js";
 
@@ -27,7 +28,10 @@ export const initGuideFeedback = () => {
         "Thanks for letting us know — this guide has been flagged for review.";
     }
     const slug = window.location.pathname.replace(/^\/+|\/+$/g, "");
-    if (slug) postJson("/api/guide-report", { slug });
+    if (slug) {
+      postJson("/api/guide-report", { slug });
+      trackEvent("guide_report", { guide_slug: slug });
+    }
   };
 
   bindCustomCommand("--report-guide", markGuideReported);

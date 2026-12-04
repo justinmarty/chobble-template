@@ -5,7 +5,7 @@ meta_description: Search or select your email service below for step-by-step
   instructions on keeping important emails out of your spam folder.
 permalink: /
 eleventyNavigation:
-  key: View all guides
+  key: 📚 View all guides
   order: 1
 blocks:
   - type: hero
@@ -28,7 +28,7 @@ blocks:
         link: /aol/
       - image: providers/at-t-yahoo-email.png
         name: AT&T Yahoo Email
-        link: /yahoo/
+        link: /att/
       - image: providers/bell-canada-mail.png
         name: Bell Canada Mail
         link: /bell-canada/
@@ -75,7 +75,7 @@ blocks:
         name: iiNet Webmail
         link: /iinet/
       - image: providers/juno-webmail.png
-        name: Juno WebMail
+        name: Juno & NetZero Webmail
         link: /juno/
       - image: providers/mail-com.png
         name: Mail.com
@@ -112,7 +112,7 @@ blocks:
         link: /reagan/
       - image: providers/sbc-global-mail.png
         name: SBC Global mail
-        link: /yahoo/
+        link: /att/
       - image: providers/seznam-email.png
         name: Seznam Email
         link: /seznam-en/
@@ -134,6 +134,12 @@ blocks:
       - image: providers/thunderbird.jpg
         name: Thunderbird
         link: /thunderbird/
+      - image: providers/tuta-mail.png
+        name: Tuta Mail
+        link: /tuta/
+      - image: providers/virgin-media-mail.png
+        name: Virgin Media Mail
+        link: /virgin-media/
       - image: providers/windstream.png
         name: Windstream
         link: /windstream/

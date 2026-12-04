@@ -1,14 +1,52 @@
 {%- comment -%}
-  Head metadata and production-gated third-party scripts (Google AdSense and
-  optional Cloudflare Web Analytics). External script tags are emitted only when
+  Head metadata and production-gated third-party scripts (Google Consent Mode v2,
+  Google Analytics 4, Google AdSense Auto Ads, and optional Cloudflare Web
+  Analytics). External script tags are emitted only when
   env.enableExternalScripts is true so local builds and a11y checks stay offline.
 {%- endcomment -%}
 {%- if config.adsense_publisher_id -%}
   <meta name="google-adsense-account" content="{{ config.adsense_publisher_id }}">
-  {%- if env.enableExternalScripts -%}
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ config.adsense_publisher_id }}" crossorigin="anonymous"></script>
-  {%- endif -%}
 {%- endif -%}
-{%- if config.cloudflare_analytics_token and env.enableExternalScripts -%}
-  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ config.cloudflare_analytics_token }}"}'></script>
+{%- if env.enableExternalScripts -%}
+  {%- if config.ga_measurement_id or config.adsense_publisher_id -%}
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('consent', 'default', {
+        ad_storage: 'denied',
+        ad_user_data: 'denied',
+        ad_personalization: 'denied',
+        analytics_storage: 'denied',
+        region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH'],
+        wait_for_update: 500
+      });
+    </script>
+  {%- endif -%}
+  {%- if config.ga_measurement_id -%}
+    <script async fetchpriority="low" src="https://www.googletagmanager.com/gtag/js?id={{ config.ga_measurement_id }}"></script>
+    <script>
+      (() => {
+        if (location.hostname !== 'whitelist.guide') return;
+        const cleanUrl = new URL(location.href);
+        const hasSender = cleanUrl.searchParams.has('sender');
+        cleanUrl.searchParams.delete('sender');
+        for (const [key, value] of [...cleanUrl.searchParams.entries()]) {
+          if (value.includes('@')) cleanUrl.searchParams.delete(key);
+        }
+        gtag('js', new Date());
+        gtag('config', '{{ config.ga_measurement_id }}', {
+          page_location: cleanUrl.toString(),
+          has_sender: hasSender
+        });
+      })();
+    </script>
+  {%- endif -%}
+  {%- if config.adsense_publisher_id -%}
+    {%- unless no_index -%}
+      <script async fetchpriority="low" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ config.adsense_publisher_id }}" crossorigin="anonymous"></script>
+    {%- endunless -%}
+  {%- endif -%}
+  {%- if config.cloudflare_analytics_token -%}
+    <script defer fetchpriority="low" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ config.cloudflare_analytics_token }}"}'></script>
+  {%- endif -%}
 {%- endif -%}

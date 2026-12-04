@@ -1,117 +1,95 @@
 ---
-name: Jak nastavit důvěryhodné adresy pro Seznam Email
-meta_title: Jak nastavit důvěryhodné adresy pro Seznam Email
-meta_description: Seznam.cz používá pokročilé systémy pro filtrování nevyžádané
-  pošty (spamu). Někdy se ale stane, že se do spamu dostanou i e-maily, které
-  chcete...
+name: Jak nastavit důvěryhodné adresy pro Seznam Email (aktualizováno pro 2026)
+meta_title: Jak nastavit důvěryhodné adresy pro Seznam Email (aktualizováno pro 2026)
+meta_description: Zjistěte, jak nastavit důvěryhodné adresy v Seznam Emailu (Email.cz), přidat odesílatele do kontaktů a označit zprávu jako Není spam, aby e-maily dorazily.
 permalink: /seznam/
 blocks:
   - type: include
     file: sender-banner.html
   - type: split-html
     compact: true
-    content: >-
-      # Jak nastavit důvěryhodné adresy pro Seznam Email
+    content: |
+      # Jak nastavit důvěryhodné adresy pro Seznam Email (aktualizováno pro 2026)
 
+      Seznam Email (včetně schránek `@seznam.cz`, `@email.cz` a `@post.cz`) automaticky třídí nevyžádanou poštu do složky **Spam** nebo **Hromadné**, ale občas tam omylem skončí i zprávy, které chcete dostávat. Přidáním odesílatele mezi **Důvěryhodné adresy** (tzv. whitelist) nebo do **Kontaktů** zajistíte doručení do vaší doručené pošty.
 
-      Seznam.cz používá pokročilé systémy pro filtrování nevyžádané pošty
-      (spamu). Někdy se ale stane, že se do spamu dostanou i e-maily, které
-      chcete dostávat. Tento návod vám ukáže, jak zajistit, aby důležité zprávy
-      vždy dorazily do vaší doručené pošty.
-    figure_html: <nav class="table-of-contents" data-toc-levels="2,3"><h2
-      class="toc-title">Na této stránce</h2></nav>
+      Přidejte <strong data-sender-placeholder>e-mailovou adresu odesílatele</strong> podle kroků níže **na počítači** nebo **v mobilní aplikaci Email.cz**, aby důležité zprávy vždy dorazily do složky **Doručené**. Nejúčinnější možností je přidání mezi **Důvěryhodné adresy**.
+    figure_html: <nav class="table-of-contents" data-toc-levels="2,3"><h2 class="toc-title">Na této stránce</h2></nav>
   - type: callout
     variant: info
     icon: hugeicons:information-circle
+    compact: true
     name: English version
     content: "[Read this guide in English](/seznam-en/)."
   - type: markdown
     compact: true
-    content: >-
-      ## Přidání odesílatele do kontaktů
+    content: |
+      ## Přidání odesílatele mezi důvěryhodné adresy ⭐
 
+      Přidání odesílatele nebo domény mezi **Důvěryhodné adresy** je nejspolehlivější způsob v Seznam Emailu: vypne automatickou kontrolu spamu pro danou adresu, doručí zprávy přímo do složky **Doručené** a zobrazí u nich zelenou ikonu zaškrtnutí.
 
-      Nejjednodušší způsob, jak zabránit tomu, aby e-maily od konkrétního
-      odesílatele skončily ve spamu, je přidat si ho do kontaktů. Můžete to
-      udělat i před obdržením první zprávy. Seznam.cz pak bude považovat zprávy
-      od tohoto odesílatele za důvěryhodné a doručí je přímo do vaší doručené
-      pošty.
+      ### Na počítači 💻
 
+      Seznam důvěryhodných adres můžete upravovat na počítači (v mobilní aplikaci můžete zprávu označit jako **Není spam**).
 
-      **Jak přidat nový kontakt:**
+      1. Otevřete [Seznam Email](https://email.seznam.cz/) na počítači a přihlaste se *(přesměruje na `login.szn.cz`)*
+      2. Klikněte na **Nastavení** (ikona ozubeného kola vlevo dole) a poté na sekci **Spam**
+      3. V části **Důvěryhodné adresy** klikněte na **Přidat adresu**
+      4. Zadejte <strong data-sender-placeholder>e-mailovou adresu odesílatele</strong> (nebo celou doménu, například `example.com`) a klikněte na **Přidat**
 
-
-      1. [Přihlaste se](https://login.szn.cz/) ke svému e-mailovému účtu na
-      Seznam.cz.
-
-      2. V levém menu klikněte na **Kontakty** (v dolní části).
-
-         ![Kontakty](/images/guides/seznam-en-1-kontakty-tlacitko.png)
-      3. Klikněte na tlačítko **Přidat kontakt** (v horní části).
-
-         ![Přidat kontakt](/images/guides/seznam-en-2-adresar-kontakt-tlacitko.png)
-      4. Vyplňte formulář. Povinné jsou pole **Jméno**, **Příjmení** a
-      **E-mail**. Zadejte jméno a příjmení dle vlastního uvážení a hlavně
-      správně vyplňte e-mailovou adresu odesílatele.
-
-      5. Klikněte na **Uložit změny**.
-
-
-      Alternativně můžete kontakt vytvořit přímo z přijaté zprávy:
-
-
-      1. Otevřete e-mail od odesílatele, kterého chcete přidat do kontaktů a
-      klikněte na jeho e-mailovou adresu v poli "Od".
-
-      2. Zobrazí se okno s náhledem a možnostmi.
-
-      3. Klikněte na **Vytvořit kontakt**.
+      *Rychlý tip z otevřeného e-mailu:* Otevřete zprávu od odesílatele, klikněte na jeho e-mailovou adresu v hlavičce a vyberte **Důvěryhodná adresa**.
   - type: markdown
     compact: true
-    content: >-
-      ## Přidání odesílatele mezi důvěryhodné adresy
+    content: |
+      ## Přidání odesílatele do kontaktů 👤
 
+      Odesílatelé uložení v **Kontaktech** na Seznam.cz jsou automaticky považováni za důvěryhodné, takže se jejich budoucí zprávy nedostanou do spamu.
 
-      Pokud nechcete přidávat odesílatele do kontaktů, můžete ho označit jako
-      důvěryhodného. Provedete to tak, že přesunete e-mail ze složky Spam do
-      doručené pošty. Seznam.cz si to zapamatuje a příští zprávy od tohoto
-      odesílatele už budou chodit přímo do doručené pošty. Seznam spolehlivých
-      adres najdete v **Nastavení** > **Spam**.
+      ### Na počítači 💻
 
+      1. Otevřete [Seznam Email](https://email.seznam.cz/) na počítači a přihlaste se
+      2. V levém menu klikněte na **Kontakty**
+      3. Klikněte na tlačítko **Přidat kontakt** v horní části
+      4. Vyplňte povinná pole **Jméno**, **Příjmení** a do pole **E-mail** zadejte <strong data-sender-placeholder>e-mailovou adresu odesílatele</strong>
+      5. Klikněte na **Uložit změny**
 
-      **Jak zobrazit, aktualizovat nebo změnit seznam důvěryhodných adres:**
-
-
-      1. [Přihlaste se](https://login.szn.cz/) ke svému e-mailovému účtu na
-      Seznam.cz.
-
-      2. Klikněte na **Nastavení** a poté na **Spam**.
-
-      3. V sekci **Důvěryhodné adresy** můžete přidávat e-mailové adresy, od
-      kterých chcete vždy dostávat zprávy do doručené pošty.
-
-
-      Zprávy od důvěryhodných odesílatelů jsou označeny zelenou ikonou
-      zaškrtnutí.
+      *Alternativně přímo z přijaté zprávy:* Otevřete e-mail od odesílatele, klikněte na jeho adresu v poli **Od** a vyberte **Vytvořit kontakt**.
   - type: markdown
     compact: true
-    content: >-
-      ## Potřebujete další pomoc?
+    content: |
+      ## Označení e-mailu jako Není spam ✅
 
+      Pokud již chtěný e-mail skončil ve složce **Spam** (nebo se newsletter zařadil do složky **Hromadné**), jeho přesunutím do **Doručené** nebo kliknutím na **Není spam** zprávu zachráníte a označíte odesílatele jako důvěryhodného.
 
-      **Přijímání e-mailů:**
+      ### Na počítači 💻
 
+      1. Otevřete [Seznam Email](https://email.seznam.cz/) na počítači a přihlaste se
+      2. V levém seznamu složek klikněte na **Spam** (nebo na **Hromadné**)
+      3. Otevřete nebo vyberte zprávu, kterou chcete zachovat
+      4. Klikněte na **Není spam** v horní liště—nebo e-mail přesuňte do složky **Doručené**
 
-      Pokud potřebujete další informace ohledně přijímání e-mailů, navštivte
-      [oficiální nápovědu Seznam.cz](https://napoveda.seznam.cz/cz/).
+      ### V mobilní aplikaci Email.cz 📱
 
+      1. Otevřete aplikaci **Email.cz** v telefonu nebo tabletu
+      2. Otevřete nabídku složek a klepněte na **Spam** (případně **Hromadné**)
+      3. Klepněte na e-mail, který chcete zachovat
+      4. Klepněte na **Není spam** v horní liště—nebo přes nabídku tří teček přesuňte zprávu do složky **Doručené**
+  - type: markdown
+    compact: true
+    content: |
+      ## Podobné návody 📚
 
-      **Odesílání e-mailů:**
+      Potřebujete tento návod v angličtině? Přejděte na anglickou verzi:
 
+      - [How to whitelist in Seznam Email (English)](/seznam-en/)
+  - type: markdown
+    compact: true
+    content: |
+      ## Potřebujete další pomoc? 🤔
 
-      Pokud máte problémy s odesíláním e-mailů uživatelům Seznam.cz, podívejte
-      se na [stránku nápovědy Seznam.cz pro hromadné
-      rozesílání](https://napoveda.seznam.cz/cz/email/spam-hromadne/).
+      **Přijímání e-mailů:** Další informace o důvěryhodných adresách, spamu a složkách najdete v [Nápovědě Seznam Emailu](https://o-seznam.cz/napoveda/email/).
+
+      **Odesílání e-mailů:** Pokud máte potíže s doručováním zpráv uživatelům Seznam.cz, podívejte se na [Nápovědu Seznam Emailu pro práci se zprávami](https://o-seznam.cz/napoveda/email/prace-se-zpravami/) nebo na [Seznam Feedback Loop](https://fbl.seznam.cz/) pro hromadné rozesílatele.
   - type: snippet
     reference: guide-feedback
 ---

@@ -3,6 +3,7 @@ import { initGuideFeedback } from "#public/ui/guide-feedback.js";
 import { initProviderFilter } from "#public/ui/provider-filter.js";
 import { initProviderRequest } from "#public/ui/provider-request.js";
 import { initSenderParam } from "#public/ui/sender-param.js";
+import { trackEvent } from "#public/utils/analytics.js";
 import { bindCustomCommand } from "#public/utils/command.js";
 
 const GUIDE_HTML = `
@@ -95,6 +96,7 @@ afterEach(() => {
   vi.restoreAllMocks();
   vi.unstubAllGlobals();
   delete window.CommandEvent;
+  delete window.gtag;
   document.body.innerHTML = "";
   setPathAndQuery("/");
 });
@@ -208,6 +210,8 @@ describe("initSenderParam", () => {
   test("handles clipboard copy success, repeat toggle, timer reset, failure, and missing tip", async () => {
     vi.useFakeTimers({ shouldAdvanceTime: true });
     vi.stubGlobal("requestAnimationFrame", (cb) => cb());
+    const gtagMock = vi.fn();
+    window.gtag = gtagMock;
     const writeText = vi
       .fn()
       .mockResolvedValueOnce(undefined)
@@ -231,6 +235,9 @@ describe("initSenderParam", () => {
       expect(writeText).toHaveBeenCalledWith("team@example.com");
       expect(tip.textContent).toBe("Copied");
     });
+    expect(gtagMock).toHaveBeenCalledWith("event", "copy_sender", {
+      copy_ok: true,
+    });
 
     copyBtn.click();
     await vi.waitFor(() => {
@@ -241,6 +248,9 @@ describe("initSenderParam", () => {
     await vi.waitFor(() => {
       expect(copyBtn.hasAttribute("data-failed")).toBe(true);
       expect(tip.textContent).toBe("Copy failed");
+    });
+    expect(gtagMock).toHaveBeenCalledWith("event", "copy_sender", {
+      copy_ok: false,
     });
 
     vi.advanceTimersByTime(2000);
@@ -305,6 +315,44 @@ describe("initProviderFilter", () => {
       true,
     );
   });
+
+  test("matches aliases for Optimum/Suddenlink, Phone Co-op, AT&T, Tuta, and Virgin Media", () => {
+    document.body.innerHTML = `
+      <main class="design-system">
+        <search class="provider-filter" data-provider-filter>
+          <input type="search" id="provider-filter-input">
+          <p data-provider-filter-status></p>
+          <p data-provider-filter-empty hidden></p>
+        </search>
+        <ul class="items">
+          <li><h3><a href="/optimum/">Optimum Email</a></h3></li>
+          <li><h3><a href="/phone-co-op/">The Phone Co-Op</a></h3></li>
+          <li><h3><a href="/att/">AT&T Yahoo Email</a></h3></li>
+          <li><h3><a href="/tuta/">Tuta Mail</a></h3></li>
+          <li><h3><a href="/virgin-media/">Virgin Media Mail</a></h3></li>
+        </ul>
+      </main>
+    `;
+    initProviderFilter();
+
+    const hiddenFlags = () =>
+      [...document.querySelectorAll("ul.items > li")].map((c) => c.hidden);
+
+    filterBy("@suddenlink.net");
+    expect(hiddenFlags()).toEqual([false, true, true, true, true]);
+
+    filterBy("@myphone.coop");
+    expect(hiddenFlags()).toEqual([true, false, true, true, true]);
+
+    filterBy("@bellsouth.net");
+    expect(hiddenFlags()).toEqual([true, true, false, true, true]);
+
+    filterBy("@tutamail.com");
+    expect(hiddenFlags()).toEqual([true, true, true, false, true]);
+
+    filterBy("@blueyonder.co.uk");
+    expect(hiddenFlags()).toEqual([true, true, true, true, false]);
+  });
 });
 
 describe("initGuideFeedback", () => {
@@ -315,6 +363,8 @@ describe("initGuideFeedback", () => {
 
   test("marks callout reported once, posts slug to /api/guide-report, and handles missing status or root path", () => {
     const fetchMock = stubOkFetch();
+    const gtagMock = vi.fn();
+    window.gtag = gtagMock;
     setPathAndQuery("/gmail/");
     document.body.innerHTML = FEEDBACK_HTML;
     initGuideFeedback();
@@ -337,6 +387,9 @@ describe("initGuideFeedback", () => {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ slug: "gmail" }),
+    });
+    expect(gtagMock).toHaveBeenCalledWith("event", "guide_report", {
+      guide_slug: "gmail",
     });
 
     status.textContent = "Keep existing confirmation";
@@ -369,6 +422,8 @@ describe("initProviderRequest", () => {
 
   test("validates blur/tooShort/customError/invalid submit, submits with honeypot, and ignores repeats", () => {
     const fetchMock = stubOkFetch();
+    const gtagMock = vi.fn();
+    window.gtag = gtagMock;
     document.body.innerHTML = REQUEST_HTML;
     initProviderRequest();
 
@@ -422,11 +477,34 @@ describe("initProviderRequest", () => {
         website: "https://bot.invalid",
       }),
     });
+    expect(gtagMock).toHaveBeenCalledWith("event", "provider_request", {});
 
     form.dispatchEvent(new Event("submit", { cancelable: true }));
     expect(fetchMock).toHaveBeenCalledTimes(1);
 
     error.remove();
     input.dispatchEvent(new Event("blur"));
+  });
+});
+
+describe("trackEvent", () => {
+  test("no-ops when window.gtag is unavailable and forwards events with optional params", () => {
+    delete window.gtag;
+    trackEvent("copy_sender", { copy_ok: true });
+
+    const gtagMock = vi.fn();
+    window.gtag = gtagMock;
+    trackEvent("provider_request");
+    trackEvent("guide_report", { guide_slug: "gmail" });
+
+    expect(gtagMock).toHaveBeenNthCalledWith(
+      1,
+      "event",
+      "provider_request",
+      {},
+    );
+    expect(gtagMock).toHaveBeenNthCalledWith(2, "event", "guide_report", {
+      guide_slug: "gmail",
+    });
   });
 });

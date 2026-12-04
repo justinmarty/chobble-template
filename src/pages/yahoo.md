@@ -1,156 +1,123 @@
 ---
-name: How to Whitelist or Allowlist Emails in Yahoo Mail (2026 Guide)
-meta_title: How to Whitelist or Allowlist Emails in Yahoo Mail (2026 Guide)
-meta_description: Yahoo! Mail is an email service launched in 1997, by the
-  American company Yahoo, Inc, and as of January 2020, Yahoo! Mail has 225
-  million users. Users...
+name: How to whitelist in Yahoo Mail (updated for 2026)
+meta_title: How to whitelist in Yahoo Mail (updated for 2026)
+meta_description: Learn how to whitelist a sender in Yahoo Mail (and AT&T or SBCGlobal) using Contacts, Not Spam, filters, and Blocked Addresses for your inbox.
 permalink: /yahoo/
 blocks:
   - type: include
     file: sender-banner.html
   - type: split-html
     compact: true
-    content: >-
-      # How to Whitelist or Allowlist Emails in Yahoo Mail (2026 Guide)
+    content: |
+      # How to whitelist in Yahoo Mail (updated for 2026)
 
+      **Yahoo Mail** (including `@yahoo.com`, `@ymail.com`, and `@rocketmail.com`) automatically screens incoming messages for spam, which can occasionally send wanted emails to your **Spam** folder by mistake. Because Yahoo Mail does not have a separate Safe Senders list, adding a sender to **Yahoo Contacts** and marking messages as **Not Spam** act as your allowlist (often called a whitelist).
 
-      Yahoo! Mail is an email service launched in 1997, by the American company
-      Yahoo, Inc, and as of January 2020, Yahoo! Mail has 225 million users.
-
-
-      Users are able to access and manage their mailboxes using webmail
-      interface, accessible using a standard web browser. Some accounts also
-      supported the use of standard mail protocols (POP3 and SMTP). Since 2015,
-      users can also connect non-Yahoo e-mail accounts to the webmail client.
-
-
-      Yahoo Mail uses automated algorithms to protect users from unwanted mail.
-      However, legitimate messages sometimes end up in the Spam folder. Because
-      Yahoo Mail does not have a single button labeled "Whitelist," you can
-      ensure trusted senders always land in your inbox by using a combination of
-      **Not Spam flags**, **Contacts additions**, and **custom Inbox Filters**.
-    figure_html: <nav class="table-of-contents" data-toc-levels="2,3"><h2
-      class="toc-title">On this page</h2></nav>
+      Follow the steps below **on a computer** or **in the Yahoo Mail mobile app** so messages from <strong data-sender-placeholder>the sender's email address</strong> reach your inbox. Adding the sender to **Contacts** and marking messages as **Not Spam** are the strongest options.
+    figure_html: <nav class="table-of-contents" data-toc-levels="2,3"><h2 class="toc-title">On this page</h2></nav>
+  - type: callout
+    variant: info
+    icon: hugeicons:information-circle
+    compact: true
+    name: Using AT&T, SBCGlobal, BellSouth, Frontier, or Cox Email?
+    content: "**AT&T (`@att.net`), SBCGlobal (`@sbcglobal.net`), BellSouth (`@bellsouth.net`), PacBell (`@pacbell.net`), SWBell (`@swbell.net`), Frontier (`@frontier.com`, `@frontiernet.net`), and Cox (`@cox.net`)** email accounts run on Yahoo Mail. Sign in at [Yahoo Mail](https://mail.yahoo.com/) (or through your usual ISP sign-in page) with your full email address and password and follow the exact steps below."
   - type: markdown
     compact: true
-    content: >-
-      ## Method 1: Mark Email as "Not Spam"
+    content: |
+      ## Add the sender to your Yahoo Contacts 👤
 
+      Saving a sender to your **Yahoo Contacts** is the strongest everyday way to show Yahoo Mail that you know and trust them.
 
-      If an email from a trusted sender has already landed in your Spam folder,
-      marking it as "Not Spam" moves the email back to your Inbox and trains
-      Yahoo’s filter to recognize future messages from this sender.
+      ### On a computer 💻
 
+      1. Open [Yahoo Mail](https://mail.yahoo.com/) (or your ISP's Yahoo Mail sign-in page) on your computer and sign in with your full email address
+      2. Click the **Contacts** card icon in the toolbar on the right side of the screen
+      3. Click **Add a new contact**
+      4. Enter the sender's name and <strong data-sender-placeholder>the sender's email address</strong>
+      5. Click **Save**
 
-      ### On Desktop (Web Browser):
+      *Quick shortcut:* Open an email from the sender, hover over their name, click the **More** three-dot (`•••`) icon on the pop-up card, and select **Add to Contacts**.
 
+      ### In the Yahoo Mail mobile app 📱
 
-      1. Navigate to the **Spam** folder in the left navigation pane. *(If
-      hidden, click **More** beneath the Sent folder).*
-
-      2. Open the email from the sender.
-
-      3. Click the **Not Spam** button in the toolbar directly above the email.
-         - *Alternative:* Drag and drop the email directly from the Spam folder into the **Inbox** folder.
-
-      ### On Mobile (Yahoo Mail App & Mobile Browser):
-
-
-      1. Open the Yahoo Mail app (or go to `mail.yahoo.com` in your mobile
-      browser).
-
-      2. Tap the **Menu / Folders** icon and select the **Spam** folder.
-
-      3. Open the message from the sender.
-
-      4. Tap the **More options (•••)** icon or **Move** icon at the top/bottom
-      menu.
-
-      5. Select **Not Spam** or **Move to Inbox**.
+      1. Open the **Yahoo Mail** app on your phone or tablet
+      2. Open an email from the sender
+      3. Tap the sender's name or profile icon at the top of the message
+      4. Tap **Add to Contacts**
+      5. Tap **Save**
   - type: markdown
     compact: true
-    content: >-
-      ## Method 2: Add Sender to Your Yahoo Contacts
+    content: |
+      ## Mark an email as Not Spam ✅
 
+      If a wanted email already landed in your **Spam** folder, marking it as **Not Spam** moves it back to your inbox and teaches Yahoo Mail's filter to trust future messages from that sender.
 
-      Adding a sender’s address to your contacts creates a trusted connection,
-      reducing the likelihood that Yahoo will filter their future emails as
-      spam.
+      ### On a computer 💻
 
+      1. Open [Yahoo Mail](https://mail.yahoo.com/) on your computer and sign in
+      2. Click **Spam** in the left folder list *(click **More** first if **Spam** is hidden)*
+      3. Select or open the email you want to keep
+      4. Click **Not Spam** in the toolbar at the top
 
-      ### On Desktop (Web Browser):
+      ### In the Yahoo Mail mobile app 📱
 
-
-      - **Quick Shortcut:** Open an email from the sender, **hover over their
-      name or email address** in the sender line, click the **three dots (•••)**
-      on the pop-up card, and select **Add to Contacts**.
-
-      - **Manual Method:** Click the **Contacts** icon in the left panel ->
-      click **Add new contact** -> enter the sender's email address -> click
-      **Save**.
-
-
-      ### On Mobile (Yahoo Mail App):
-
-
-      1. Open an email from the sender.
-
-      2. Tap the sender’s name or avatar at the top of the message.
-
-      3. Tap **Add to Contacts** in the details card, fill in any additional
-      details, and tap **Save**.
+      1. Open the **Yahoo Mail** app on your phone or tablet
+      2. Tap the **Menu** or **Folders** icon, then tap **Spam**
+      3. Open the email you want to keep
+      4. Tap the **More** three-dot (`•••`) icon (or **Move** icon) and tap **Not Spam** (or **Move to Inbox**)
   - type: markdown
     compact: true
-    content: >-
-      ## Method 3: Create an Inbox Filter (Most Reliable)
+    content: |
+      ## Create a filter to sort trusted emails ⚙️
 
+      Custom **Filters** automatically route messages from a specific email address or domain (such as `@example.com`) straight into your **Inbox**. **Important:** Yahoo Mail checks incoming messages for spam *before* custom filters run, so a filter cannot pull an email out of **Spam** on its own—add the sender to **Contacts** and mark messages as **Not Spam** first.
 
-      Creating an explicit filter rule is the most effective way to ensure
-      emails bypass spam checks, as filters force matching messages directly
-      into your Inbox.
+      ### On a computer 💻
 
+      Yahoo Mail only lets you create or edit filters on a computer (not in the Yahoo Mail mobile app).
 
-      > **Desktop vs. Mobile Difference:** Custom filter creation requires the
-      full desktop web browser interface. If you are on a phone, log in to
-      `mail.yahoo.com` via a browser in Desktop View mode.
-
-
-      1. Click the **Settings (gear icon)** in the top-right corner of Yahoo
-      Mail.
-
-      2. Select **More Settings**.
-
-      3. Click **Filters** in the left menu column.
-
-      4. Click **Add new filters**.
-
-      5. Enter a name for your filter (e.g., "Whitelist").
-
-      6. Under *Set rules*, set **From** to **contains**, then enter the
-      sender's email address or domain (e.g., @domain.com).
-
-      7. Under *Choose a folder to move to*, select **Inbox**.
-
-      8. Click **Save**.
+      1. Open [Yahoo Mail](https://mail.yahoo.com/) on your computer and sign in
+      2. Click the **Settings** gear icon in the top-right corner and click **More Settings**
+      3. Click **Filters** in the left menu
+      4. Click **Add new filters**
+      5. Give the filter a name, set the **From** rule to **contains**, and enter <strong data-sender-placeholder>the sender's email address</strong> (or `@example.com` for an entire domain)
+      6. Under **Choose a folder to move to**, select **Inbox**
+      7. Click **Save**
   - type: markdown
     compact: true
-    content: |-
-      ## Method 4: Check Your Blocked Senders List
+    content: |
+      ## Check your Blocked addresses list ⛔
 
-      If you are expecting an email and it is not in your Inbox or Spam folder, the address may have been accidentally blocked.
+      If emails from a trusted sender never show up in your inbox or your **Spam** folder, check that their address was not blocked by mistake.
 
-      > **Desktop vs. Mobile Difference:** Individual email addresses cannot be unblocked using the Yahoo Mail mobile app. You must use a desktop web browser or open `mail.yahoo.com` in your mobile web browser.
+      ### On a computer 💻
 
-      1. Click **Settings (gear icon)** -> **More Settings**.
-      2. Select **Security and Privacy** from the left panel.
-      3. Under **Blocked Addresses**, locate the email address.
-      4. Click the **Delete (trash icon)** next to the address to unblock it.
+      Blocked-address settings are only available on a computer (not in the Yahoo Mail mobile app).
 
-      *Note: Unblocking an address only applies to future emails. Messages received while the sender was blocked were automatically moved to the **Trash** folder and must be manually restored to your Inbox.*
+      1. Open [Yahoo Mail](https://mail.yahoo.com/) on your computer and sign in
+      2. Click the **Settings** gear icon in the top-right corner and click **More Settings**
+      3. Click **Security and privacy** in the left menu
+      4. Under **Blocked addresses**, look for <strong data-sender-placeholder>the sender's email address</strong>
+      5. If you see it listed, click the **Delete** trash can icon next to it *(messages received while an address was blocked went to **Trash**, so check there for older emails)*
+  - type: markdown
+    compact: true
+    content: |
+      ## Similar guides 📚
 
-      ### Note
+      Using an email service that shares Yahoo Mail's platform or transition? Check these guides as well:
 
-      Using Yahoo Mail filters does not prevent email from going to your spam folder. All email goes through the spam filter before going through other filters ([source](https://help.yahoo.com/kb/fix-issues-yahoo-mail-filters-sln27270.html)).
+      - [How to whitelist in AT&T Mail](/att/)
+      - [How to whitelist in Cox Email](/cox/)
+      - [How to whitelist in AOL Mail](/aol/)
+      - [How to whitelist in Xfinity (Comcast) Email](/xfinity/)
+  - type: markdown
+    compact: true
+    content: |
+      ## For more help 🤔
+
+      **Receiving emails:** Visit [Yahoo Mail Help](https://help.yahoo.com/) for more guidance on contacts, filters, blocked addresses, and missing messages.
+
+      **Sending emails:** If you send emails to Yahoo Mail, AT&T, SBCGlobal, or Cox recipients and need delivery guidance, visit [Yahoo Sender Hub](https://senders.yahooinc.com/) or check [Yahoo delivery error codes](https://senders.yahooinc.com/smtp-error-codes/).
   - type: snippet
     reference: guide-feedback
 ---

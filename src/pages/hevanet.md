@@ -1,86 +1,84 @@
 ---
-name: How to white list in Hevanet Webmail
-meta_title: How to white list in Hevanet Webmail
-meta_description: Spam filtering is an excellent tool many email providers use
-  to help manage the massive flow of unwanted email messages sent every day.
-  Most of the...
+name: How to whitelist in Hevanet Webmail (updated for 2026)
+meta_title: How to whitelist in Hevanet Webmail (updated for 2026)
+meta_description: Learn how to whitelist a sender in Hevanet Webmail using Allowed Senders, Blocked Senders, Not Spam, and spam threshold settings for your inbox.
 permalink: /hevanet/
 blocks:
   - type: include
     file: sender-banner.html
   - type: split-html
     compact: true
-    content: >-
-      # How to white list in Hevanet Webmail
+    content: |
+      # How to whitelist in Hevanet Webmail (updated for 2026)
 
+      Hevanet Webmail (now serviced primarily through Email Maniacs for `@hevanet.com` accounts) filters suspicious messages into your **Spam** folder, which can occasionally catch wanted emails by mistake. Adding a trusted sender to your **Allowed Senders** list (also called a whitelist or safe sender list) ensures their emails are never marked as spam.
 
-      Spam filtering is an excellent tool many email providers use to help
-      manage the massive flow of unwanted email messages sent every day. Most of
-      the time, this process happens silently behind the scenes, but sometimes
-      the process becomes very apparent when you don’t receive a message you
-      expect or want to receive. To stop you from getting unwanted emails, and
-      to help protect you against malicious emails, Hevanet Webmail has various
-      spam-fighting tools. Here we cover the things you can do in your Hevanet
-      Webmail account to mark a sender as **not spam** or add them to an
-      **allowed senders** list.
-    figure_html: <nav class="table-of-contents" data-toc-levels="2,3"><h2
-      class="toc-title">On this page</h2></nav>
+      Because Hevanet Webmail does not offer a dedicated mobile app, follow the steps below **on a computer** so messages from <strong data-sender-placeholder>the sender's email address</strong> reach your inbox. Adding the sender to **Allowed Senders** is the strongest option.
+    figure_html: <nav class="table-of-contents" data-toc-levels="2,3"><h2 class="toc-title">On this page</h2></nav>
   - type: markdown
     compact: true
-    content: >-
-      ## Mark an email as not spam
+    content: |
+      ## Add the sender to your Allowed Senders list ⭐
 
+      Adding an email address or domain to your **Allowed Senders** list guarantees that future messages from that sender bypass Hevanet's spam filter and go straight to your inbox.
 
-      Hevanet Webmail's spam (junk) filters may occasionally send legitimate
-      email into your spam folder, which may be because other users have marked
-      similar emails as spam. If you seem to be missing emails or you haven't
-      got an email you were expecting, check the Spam folder first. You should
-      regularly check your Spam folder as sometimes emails you’re expecting may
-      end up there. If they do:
+      ### On a computer 💻
 
+      Hevanet Webmail manages Allowed Senders on a computer (not in a mobile app).
 
-      1. Log in to [Hevanet Webmail](https://web.hevanet.com/webmail.html) from
-      a computer
-
-      2. Select the **Spam** folder from the left
-
-      3. Select the desired message
-
-      4. Select the **Not spam** button at the top
-
-
-      Doing this tells Hevanet Webmail that you want to receive email from that
-      sender and it will help train the spam filtering system. Marking a message
-      as “Not spam” won’t necessarily guarantee that future email messages from
-      that sender will be put into your Inbox. To improve the automatic
-      filtering, you can also add the sender’s email address to your **allowed
-      senders** list.
+      1. Open [Hevanet Webmail](https://web.hevanet.com/webmail.html) on your computer (or sign in at [Email Maniacs Webmail](https://emailmaniacs.com/WebMail.html) if your `@hevanet.com` mailbox was moved there)
+      2. Click **Settings**
+      3. Click **Spam Settings**
+      4. Under **Allowed Senders**, enter <strong data-sender-placeholder>the sender's email address</strong> on its own line (if adding an entire domain, you must include `*@` at the front, such as `*@example.com`)
+      5. Click **Save**
   - type: markdown
     compact: true
-    content: >-
-      ## Using the Allowed Senders list
+    content: |
+      ## Check your Blocked Senders list ⛔
 
+      If emails from a trusted sender never reach your inbox, check that their email address or domain was not placed on your **Blocked Senders** list by mistake.
 
-      The Hevanet Webmail spam filters may occasionally put a legitimate email
-      into your spam folder, which may be because other users have marked
-      similar emails as spam. If you seem to be missing emails, or didn't
-      receive an email you were expecting, check the Spam folder first. Once
-      you've done that, you can also add that sender to your allowed senders
-      list. This lists helps make sure that emails you wish to receive are never
-      put into your Spam.
+      ### On a computer 💻
 
+      1. Open [Hevanet Webmail](https://web.hevanet.com/webmail.html) (or [Email Maniacs Webmail](https://emailmaniacs.com/WebMail.html)) on your computer and sign in
+      2. Click **Settings**, then click **Spam Settings**
+      3. Review the **Blocked Senders** list for <strong data-sender-placeholder>the sender's email address</strong> or their domain
+      4. Delete any entry you want to allow and click **Save**
+  - type: markdown
+    compact: true
+    content: |
+      ## Mark an email as Not Spam ✅
 
-      1. Log in to [Hevanet Webmail](https://web.hevanet.com/webmail.html) from
-      a computer
+      If a wanted email has already landed in your **Spam** folder, marking it as **Not Spam** moves it back to your inbox and helps train the filter for future messages.
 
-      2. Select **Settings**
+      ### On a computer 💻
 
-      3. Select **Spam Settings**
+      1. Open [Hevanet Webmail](https://web.hevanet.com/webmail.html) (or [Email Maniacs Webmail](https://emailmaniacs.com/WebMail.html)) on your computer and sign in
+      2. Click the **Spam** folder on the left side of the screen
+      3. Check the box next to the email you were expecting
+      4. Click **Not Spam** at the top to move it to your **Inbox**
 
-      4. Enter the email address of the sender you want to allow in the text
-      field (one per line)
+      *Tip:* If you read your `@hevanet.com` email in Apple Mail, Outlook, or Thunderbird, check that app's junk folder too—those apps can filter messages separately.
+  - type: markdown
+    compact: true
+    content: |
+      ## Check your Spam Threshold Level (last resort) ⚠️
 
-      5. Select **Save**
+      By default, Hevanet sets your spam filter **Threshold Level** to **Normal**. If it was changed to **High** or **Very High**, wanted emails are much more likely to be sent to **Spam**.
+
+      ### On a computer 💻
+
+      1. Open [Hevanet Webmail](https://web.hevanet.com/webmail.html) (or [Email Maniacs Webmail](https://emailmaniacs.com/WebMail.html)) on your computer and sign in
+      2. Click **Settings**, then click **Spam Settings**
+      3. Set **Threshold Level** back to **Normal** and click **Save**
+  - type: markdown
+    compact: true
+    content: |
+      ## For more help 🤔
+
+      **Receiving emails:** Visit [Hevanet Tech Support](https://web.hevanet.com/tech/support.html), or view the Email Maniacs guides for [Allow or Block Senders](https://emailmaniacs.com/Support/Allow-or-Block-Sender.html) and [Checking Spam Email](https://emailmaniacs.com/Support/Check-Spam-Email-Folder.html).
+
+      **Sending emails:** If you send emails to `@hevanet.com` addresses and need assistance, visit the [Hevanet Contact Page](https://web.hevanet.com/contact.html).
   - type: snippet
     reference: guide-feedback
 ---

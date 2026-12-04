@@ -95,6 +95,7 @@ Every setting [config.json](../src/_data/config.json) accepts, from the [config 
 | `currency` | `string` | `"GBP"` | Any | \[ISO 4217\](https://en.wikipedia.org/wiki/ISO\_4217) code of the currency product prices are in, e.g. \`GBP\`, \`EUR\`, \`USD\`. |
 | `review_sources` | `object` | `{}` | Any | Where \`npm run fetch-reviews\` collects reviews from: \`google\_business\_id\` (a Google Maps place ID), \`facebook\_page\_url\`, and \`trustpilot\_url\`. Leave a source out to skip it. |
 | `adsense_publisher_id` | `string` | `null` | Any | Google AdSense publisher ID (e.g. \`ca-pub-...\`); renders the account meta tag and, on production builds, the Auto Ads script. |
+| `ga_measurement_id` | `string` | `null` | Any | Google Analytics 4 Measurement ID (e.g. \`G-...\`); renders the async Google tag with Consent Mode v2 defaults and URL PII scrubbing on production builds. |
 | `cloudflare_analytics_token` | `string` | `null` | Any | Cloudflare Web Analytics site token; renders the beacon script on production builds when not injected automatically by Cloudflare. |
 | `disable_liquid_cache` | `boolean` | `false` | Any | Turn off Liquid template caching while debugging templates. |
 

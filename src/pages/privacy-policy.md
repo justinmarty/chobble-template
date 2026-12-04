@@ -1,78 +1,44 @@
 ---
 name: Privacy Policy
-meta_title: Privacy Policy
-meta_description: Privacy policy for Whitelist Guide.
+meta_title: Privacy Policy - Whitelist Guide
+meta_description: Privacy policy for Whitelist Guide covering sender customization, anonymous feedback, Google AdSense cookies, and Google Analytics 4.
 permalink: /privacy-policy/
 blocks:
   - type: hero
     compact: true
     content: |
       # Privacy Policy
+
+      Effective for **Whitelist Guide** (`https://whitelist.guide`).
   - type: markdown
+    compact: true
     content: |
-      ## Who we are
+      ## Overview
 
-      Our website address is: https://whitelist.guide.
+      Whitelist Guide (`https://whitelist.guide`) is a free static reference providing plain-English email safelisting instructions. We do not offer user accounts, logins, or comment forms, and we do not sell personal information.
 
-      ## What personal data we collect and why we collect it
+      ## URL Customization (`?sender=`)
 
-      ### Comments
+      When you follow a customized link containing a `?sender=` parameter, your browser reads that email address or domain locally to insert copy-ready examples inside the guides and preserve `?sender=` across internal guide links. We strip `sender` and any email-like query parameters from pageview URLs before sending data to Google Analytics, and we do not log `?sender=` values in our application database.
 
-      When visitors leave comments on the site we collect the data shown in the comments form, and also the visitor’s IP address and browser user agent string to help spam detection.
+      ## Outdated Guide Reports & Provider Requests
 
-      An anonymized string created from your email address (also called a hash) may be provided to the Gravatar service to see if you are using it. The Gravatar service privacy policy is available here: https://automattic.com/privacy/. After approval of your comment, your profile picture is visible to the public in the context of your comment.
+      When you tap **Report outdated guide** on a guide page or submit an email service name on [Other Email Providers](/other/), our Cloudflare Worker stores only aggregate anonymous counters in Cloudflare D1 (the guide slug or requested provider name, total count, and timestamp) so we can prioritize guide updates. Please do not enter personal email addresses or private information into the missing-provider request box.
 
-      ### Media
+      ## Google AdSense & Advertising Cookies
 
-      If you upload images to the website, you should avoid uploading images with embedded location data (EXIF GPS) included. Visitors to the website can download and extract any location data from images on the website.
+      We use Google AdSense to display advertisements on public guide pages (ads are suppressed on error and utility pages).
 
-      ### Contact forms
+      - Third-party vendors, including Google, use cookies or similar identifiers to serve ads based on your prior visits to this website or other websites.
+      - Google's use of advertising cookies enables it and its partners to serve ads based on your visit to Whitelist Guide and/or other sites on the Internet.
+      - You can learn more at [How Google uses information from sites or apps that use our services](https://policies.google.com/technologies/partner-sites) and opt out of personalized advertising at [Google Ads Settings](https://adssettings.google.com/) (or via [YourAdChoices](https://optout.aboutads.info/)).
+      - For visitors in the European Economic Area (EEA), the United Kingdom, and Switzerland, ad and analytics storage default to denied via Google Consent Mode v2 until you make a choice in the site's consent prompt.
 
-      ### Cookies
+      ## Google Analytics 4
 
-      If you leave a comment on our site you may opt-in to saving your name, email address and website in cookies. These are for your convenience so that you do not have to fill in your details again when you leave another comment. These cookies will last for one year.
+      We use Google Analytics 4 (`G-LXGJBXMXME`) to understand aggregate page traffic and whether core features (such as copying a sender address, reporting an outdated guide, or requesting a provider) work reliably. Analytics pageview URLs are scrubbed in the browser to remove `?sender=` email addresses, and custom events never transmit personal email addresses. You can opt out across sites with the [Google Analytics Opt-out Browser Add-on](https://tools.google.com/dlpage/gaoptout).
 
-      If you visit our login page, we will set a temporary cookie to determine if your browser accepts cookies. This cookie contains no personal data and is discarded when you close your browser.
+      ## Hosting & Security Logs
 
-      When you log in, we will also set up several cookies to save your login information and your screen display choices. Login cookies last for two days, and screen options cookies last for a year. If you select "Remember Me", your login will persist for two weeks. If you log out of your account, the login cookies will be removed.
-
-      If you edit or publish an article, an additional cookie will be saved in your browser. This cookie includes no personal data and simply indicates the post ID of the article you just edited. It expires after 1 day.
-
-      ### Embedded content from other websites
-
-      Articles on this site may include embedded content (e.g. videos, images, articles, etc.). Embedded content from other websites behaves in the exact same way as if the visitor has visited the other website.
-
-      These websites may collect data about you, use cookies, embed additional third-party tracking, and monitor your interaction with that embedded content, including tracking your interaction with the embedded content if you have an account and are logged in to that website.
-
-      ### Analytics
-
-      ## Who we share your data with
-
-      ## How long we retain your data
-
-      If you leave a comment, the comment and its metadata are retained indefinitely. This is so we can recognize and approve any follow-up comments automatically instead of holding them in a moderation queue.
-
-      For users that register on our website (if any), we also store the personal information they provide in their user profile. All users can see, edit, or delete their personal information at any time (except they cannot change their username). Website administrators can also see and edit that information.
-
-      ## What rights you have over your data
-
-      If you have an account on this site, or have left comments, you can request to receive an exported file of the personal data we hold about you, including any data you have provided to us. You can also request that we erase any personal data we hold about you. This does not include any data we are obliged to keep for administrative, legal, or security purposes.
-
-      ## Where we send your data
-
-      Visitor comments may be checked through an automated spam detection service.
-
-      ## Your contact information
-
-      ## Additional information
-
-      ### How we protect your data
-
-      ### What data breach procedures we have in place
-
-      ### What third parties we receive data from
-
-      ### What automated decision making and/or profiling we do with user data
-
-      ### Industry regulatory disclosure requirements
+      Whitelist Guide is delivered over Cloudflare Workers and Cloudflare's global edge network, which processes transient network metadata (such as IP addresses and HTTP request headers) to route requests, enforce HTTPS, and defend against abuse.
 ---

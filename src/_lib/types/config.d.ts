@@ -60,6 +60,9 @@ export type SiteConfig = {
   contact_form_target: string | null;
   formspark_id: string | null;
   botpoison_public_key: string | null;
+  adsense_publisher_id: string | null;
+  ga_measurement_id: string | null;
+  cloudflare_analytics_token: string | null;
 
   // Digit count of phone numbers to linkify; 0 (the default) disables it
   phoneNumberLength: number;

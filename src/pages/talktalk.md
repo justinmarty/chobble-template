@@ -1,130 +1,85 @@
 ---
-name: How to white list in TalkTalk Mail (updated for 2022)
-meta_title: How to white list in TalkTalk Mail (updated for 2022)
-meta_description: Email is an essential communication tool and nearly everyone
-  has an email address (or 5), but it's ubiquitous nature makes it a popular
-  target for...
+name: How to whitelist in TalkTalk Mail (updated for 2026)
+meta_title: How to whitelist in TalkTalk Mail (updated for 2026)
+meta_description: Learn how to whitelist a sender in TalkTalk Mail using Contacts, Filter Rules, your Blacklist check, and Not Spam so important emails reach your inbox.
 permalink: /talktalk/
 blocks:
   - type: include
     file: sender-banner.html
   - type: split-html
     compact: true
-    content: >-
-      # How to white list in TalkTalk Mail (updated for 2022)
+    content: |
+      # How to whitelist in TalkTalk Mail (updated for 2026)
 
+      **TalkTalk Mail** (including `@talktalk.net`, `@tiscali.co.uk`, and `@lineone.net` accounts on Open-Xchange App Suite) uses automatic spam filtering that can occasionally send wanted messages to your **Spam** folder by mistake. Unlike some providers, TalkTalk Mail's webmail interface does **not** include a standalone Safe Senders or allowlist box.
 
-      Email is an essential communication tool and nearly everyone has an email
-      address (or 5), but it's ubiquitous nature makes it a popular target for
-      unsolicited marketing messages, also known as **spam**. To combat this,
-      email providers utilize sophisticated filters that attempt to sort the
-      legitimate email
-      ([ham](https://cwiki.apache.org/confluence/display/SPAMASSASSIN/Ham)) from
-      the unwanted messages (spam).
-
-
-      Spam filtering is an excellent tool email providers use to help manage the
-      unending flow of unwanted email messages sent every day. Often, this
-      process happens silently behind the scenes, but the process can become
-      very apparent when you don’t receive a message you need. As good as spam
-      filters are, mistakes can be made.
-
-
-      To keep your inbox clean from unwanted emails and to help protect you
-      against malicious messages, [TalkTalk](http://talktalk.net/) has various
-      spam-fighting methods. If you’re not receiving email from certain senders,
-      you'll first want to check your spam folder for those messages and mark
-      them as "not spam" if you find them there. Beyond that, unfortunately,
-      TalkTalk doesn't have any of the usual "white list" or "safe senders"
-      features. The most you can do is check that you're not accidently blocking
-      messages from specific senders, or you can go with a "nuclear" option
-      which allows you to block *all* incoming messages except those sent by the
-      senders you specify. We'll discuss these in more detail below.
-    figure_html: <nav class="table-of-contents" data-toc-levels="2,3"><h2
-      class="toc-title">On this page</h2></nav>
+      Instead, follow the steps below **on a computer** to add <strong data-sender-placeholder>the sender's email address</strong> to your **Contacts**, create or review **Filter Rules**, check your **Blacklist**, and mark trapped messages as **Not spam**.
+    figure_html: <nav class="table-of-contents" data-toc-levels="2,3"><h2 class="toc-title">On this page</h2></nav>
   - type: markdown
     compact: true
-    content: >-
-      ## Mark messages as "not spam"
+    content: |
+      ## Add the sender to your Contacts 👤
 
+      Because TalkTalk Mail does not have a standalone Safe Senders list, saving a sender in your **Contacts** (Address Book) is the easiest way to record them as a trusted contact alongside your filter rules.
 
-      Email messages that are considered suspect are routed to your email
-      account's **spam** folder. Once there, the messages are deleted after a
-      short time (usually 30 days). You should take a quick look in your spam
-      folder occasionally to see if there's any messages there you think
-      shouldn't be.
+      ### On a computer 💻
 
-
-      If you're expecting a message but it doesn't arrive in your inbox after
-      several minutes, you'll want to check your spam folder to see if it ended
-      up there. If it does, you can mark it as **not spam** to move the message
-      to your inbox and help train the spam filter to accept messages like that
-      in the future.
-
-
-      **To mark a message in your spam folder as not spam:**
-
-
-      1. Log in to your [TalkTalk Mail](https://apps.talktalk.co.uk/appsuite/)
-      account from a computer
-
-      2. Go to **Mail**
-
-      3. Go to your **Spam** folder
-
-      4. **Find** and **open** the desired message
-
-      5. Select the **Not Spam** button in the toolbar or in the drop down menu
-      within the email display.
-
-         ![Screen shot showing the location of the 'not spam' option in TalkTalk mail](/images/guides/talktalk-1-marking-as-not-spam.png)
-      6. The email will be moved back to the Inbox. The TalkTalk spam filters
-      are notified that you've marked the message as "not spam".
+      1. Open [TalkTalk Mail](https://apps.talktalk.co.uk/appsuite/) on your computer and sign in
+      2. Click **Contacts** (or **Address Book**) in the top navigation bar
+      3. Click **New** → **Add contact** (or **Add new contact**)
+      4. Enter the sender's name and <strong data-sender-placeholder>the sender's email address</strong>
+      5. Click **Save**
   - type: markdown
     compact: true
-    content: >-
-      ## Check your mail filters
+    content: |
+      ## Create or review Filter Rules ⚙️
 
+      Webmail **Filter Rules** automatically route messages from a specific sender or domain (such as `@example.com`) to your **Inbox**—and reviewing existing rules ensures you did not accidentally create a rule that blocks or moves them. **Important:** TalkTalk's server-side spam checks run before webmail filter rules, so pair Filter Rules with **Contacts** and **Not spam** if messages still land in Spam.
 
-      If you find that messages from one or more senders always end up in your
-      spam, even after marking them as "not spam", check your mail filters to
-      see if you've accidently set one to block messages from certain senders.
+      ### On a computer 💻
 
-
-      1. Log in to your [TalkTalk Mail](https://apps.talktalk.co.uk/appsuite/)
-      account from a computer
-
-      2. Select the main **settings** menu (triple line button) and then select
-      **Settings**
-
-         ![TalkTalk portal settings menu](/images/guides/talktalk-2-screenshot-2021-01-18-at-7-49-59-pm.png)
-      3. On the left, expand the **Mail** section, then select **Filter Rules**
-
-         ![TalkTalk mail settings menu](/images/guides/talktalk-3-screenshot-2021-01-18-at-8-07-09-pm.png)
-      4. Review the E-mail Filter Rules. Select **Disable** next to any rule you
-      don't want to affect your incoming mail.
-
-         ![TalkTalk mail filter rules](/images/guides/talktalk-4-screenshot-2021-01-18-at-8-09-13-pm.png)
+      1. Open [TalkTalk Mail](https://apps.talktalk.co.uk/appsuite/) on your computer and sign in
+      2. Click the **Settings** gear icon (or main menu) in the top-right corner and select **All settings** (or **Settings**)
+      3. Expand **Mail** in the left menu and click **Filter Rules**
+      4. Review your existing rules and click **Disable** next to any rule that might block or move the sender's messages
+      5. Click **Add new rule** (and give the rule a name if prompted)
+      6. Under **Add condition**, select **From** → **Contains** and enter <strong data-sender-placeholder>the sender's email address</strong> (or `@example.com`)
+      7. Under **Add action**, select **Move to folder** → **Inbox**
+      8. Click **Save and apply rule now** (or **Save**)
   - type: markdown
     compact: true
-    content: >-
-      ## For more help
+    content: |
+      ## Check your Blacklist (Blocked Senders) ⛔
 
+      If emails from a trusted sender never reach your inbox or keep going straight to Spam, check that their address or domain was not added to your **Blacklist** (Blocked Senders) by mistake.
 
-      **Receiving**
+      ### On a computer 💻
 
+      1. Open [TalkTalk Mail](https://apps.talktalk.co.uk/appsuite/) on your computer and sign in
+      2. Click the **Settings** gear icon in the top-right corner and select **All settings** (or **Settings**)
+      3. Expand **Mail** in the left menu and click **Blacklist** (or **Blocked Senders**)
+      4. Look for <strong data-sender-placeholder>the sender's email address</strong> or their domain and remove it if listed, then save your changes
+  - type: markdown
+    compact: true
+    content: |
+      ## Mark an email as Not Spam ✅
 
-      If you need more help **receiving email messages** as a TalkTalk Mail
-      user, visit the [TalkTalk community support
-      site](https://community.talktalk.co.uk/).
+      If a wanted email already landed in your **Spam** folder, marking it as **Not spam** moves it back to your inbox and teaches TalkTalk's spam filter to trust future messages from that sender. TalkTalk automatically deletes messages left in **Spam** after 30 days, so check it regularly.
 
+      ### On a computer 💻
 
-      **Sending**
+      1. Open [TalkTalk Mail](https://apps.talktalk.co.uk/appsuite/) on your computer and sign in
+      2. Click **Spam** in the left folder list
+      3. Select or open the email you want to keep
+      4. Click **Not spam** in the top toolbar (or in the message action menu) to move it back to your **Inbox**
+  - type: markdown
+    compact: true
+    content: |
+      ## For more help 🤔
 
+      **Receiving emails:** Visit the [TalkTalk Help Centre](https://help-centre.talktalk.co.uk/) for help articles, account support, and live chat assistance.
 
-      If you’re an **email sender** having trouble sending email to TalkTalk
-      Mail users, visit the [TalkTalk community support
-      site](https://postmaster.mail.com/en).
+      **Sending emails:** TalkTalk does not publish a separate public postmaster portal. Senders troubleshooting delivery to TalkTalk Mail users should verify their sending configuration and consult the [TalkTalk Help Centre](https://help-centre.talktalk.co.uk/).
   - type: snippet
     reference: guide-feedback
 ---

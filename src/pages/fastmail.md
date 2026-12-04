@@ -1,104 +1,118 @@
 ---
-name: How to white list senders in Fastmail (updated for 2025)
-meta_title: How to white list senders in Fastmail (updated for 2025)
-meta_description: Tired of spam cluttering your Fastmail inbox? Fastmail offers
-  robust spam filtering with customizable options to keep unwanted messages at
-  bay. This...
+name: How to whitelist in Fastmail (updated for 2026)
+meta_title: How to whitelist in Fastmail (updated for 2026)
+meta_description: Learn how to whitelist a sender in Fastmail using Contacts, Blocked senders, Not spam, and Mail rules so important emails always reach your inbox.
 permalink: /fastmail/
 blocks:
   - type: include
     file: sender-banner.html
   - type: split-html
     compact: true
-    content: >-
-      # How to white list senders in Fastmail (updated for 2025)
+    content: |
+      # How to whitelist in Fastmail (updated for 2026)
 
+      Fastmail (covering `@fastmail.com` and `@fastmail.fm` addresses, plus custom domains hosted on Fastmail) filters incoming messages before they reach your inbox. Adding a trusted sender to your **Contacts** acts as Fastmail's allowlist (often called a whitelist or safe sender list) so their messages are never flagged as spam.
 
-      Tired of spam cluttering your Fastmail inbox? Fastmail offers robust spam
-      filtering with customizable options to keep unwanted messages at bay. This
-      guide shows you how to leverage Fastmail's features to fine-tune your spam
-      protection and keep your inbox clean.
-    figure_html: <nav class="table-of-contents" data-toc-levels="2,3"><h2
-      class="toc-title">On this page</h2></nav>
+      Follow the steps below **on a computer** or **in the Fastmail mobile app** so messages from <strong data-sender-placeholder>the sender's email address</strong> reach your inbox. Saving the sender to **Contacts** is the strongest option.
+    figure_html: <nav class="table-of-contents" data-toc-levels="2,3"><h2 class="toc-title">On this page</h2></nav>
   - type: markdown
     compact: true
-    content: >-
-      ## Using Contacts to Improve Filtering
+    content: |
+      ## Add the sender to your Fastmail Contacts 👤
 
+      Fastmail guarantees that emails from addresses in your **Contacts** bypass spam scoring and are never sent to **Spam**. You can also whitelist an entire domain (such as `*@example.com`) by adding it as an email address on a contact card.
 
-      [Fastmail](https://app.fastmail.com/)uses your contacts to improve
-      filtering. Emails from senders in your contact list receive special
-      treatment, receiving a reduced spam score. Here's how to leverage your
-      contacts:
+      ### On a computer 💻
 
+      1. Open [Fastmail](https://app.fastmail.com/) on your computer and sign in
+      2. Click the **Mail** menu in the top-left corner and select **Contacts**
+      3. Click **New contact**
+      4. Enter a name (for example, the sender's name or *"Whitelist"*) and <strong data-sender-placeholder>the sender's email address</strong> (or `*@example.com` for an entire domain)
+      5. Click **Save**
 
-      - **Adding Known Senders:** Add frequent and trusted senders to your
-      contact list to ensure their emails are not flagged as spam.
+      ### In the Fastmail mobile app 📱
 
-      - **Adding Entire Domains:** You can whitelist entire domains by adding a
-      contact with the email address `*@domain.tld` (replace `domain.tld` with
-      the actual domain) in the Email field. This applies to entries in shared
-      contact groups as well. Great for whitelisting the domain for a job or
-      school.
-
-      - **Workaround for Mailing Lists:** If you don't want to clutter contacts,
-      create a single contact named "Whitelist" and add domains as extra
-      addresses in the Email field.
+      1. Open the **Fastmail** app on your phone or tablet
+      2. Open an email from the sender and tap **Show details** (or tap the sender's address)
+      3. Tap **Add to contacts**
+      4. Tap **Save**
   - type: markdown
     compact: true
-    content: >-
-      ## Customizing Spam Protection Settings
+    content: |
+      ## Check your Blocked senders list ⛔
 
+      Fastmail checks **Blocked senders** before Contacts, Spam Protection, and Rules. Any email from a blocked address or domain goes straight to **Trash**, and blocking an address automatically removes it from Contacts.
 
-      Fine-tune your spam filtering in **Settings → Mail rules**. Locate the
-      **Spam protection** section and click **Advanced settings**. Here's a
-      breakdown of the available options:
+      ### On a computer 💻
 
+      1. Open [Fastmail](https://app.fastmail.com/) on your computer
+      2. Click the **Settings** gear icon (or open the top-left menu and click **Settings**)
+      3. Click **Filters & Rules**
+      4. Under **Blocked senders**, click **View and edit**
+      5. Check for <strong data-sender-placeholder>the sender's email address</strong> or their domain and remove any entry you want to allow
 
-      - **Filtering Options:** Choose between **Standard**, **Aggressive**, and
-      **Custom** spam filtering.
+      ### In the Fastmail mobile app 📱
 
-      - **Standard:** Sends messages with a spam score of 5 or higher to your
-      Spam folder.
-
-      - **Aggressive:** Sends messages with a spam score of 4 or higher to your
-      Spam folder and **permanently deletes** messages with a spam score of 10
-      or higher.
-
-      - **Custom:** Allows you to manually set spam score thresholds.
-
-
-      **Important Note:** If a legitimate message is incorrectly marked as spam,
-      clicking **Not spam** will apply any existing rules to the message. If no
-      rules apply, the message will be moved to your Inbox.
+      1. Open the **Fastmail** app on your phone or tablet
+      2. Tap the **Menu** button in the top-left corner, then tap **Settings**
+      3. Tap **Filters & Rules**
+      4. Under **Blocked senders**, tap **View and edit**
+      5. Look for <strong data-sender-placeholder>the sender's email address</strong> or their domain and remove any entry you want to allow
   - type: markdown
     compact: true
-    content: >-
-      ## Adding and Deleting Contacts
+    content: |
+      ## Mark an email as Not spam ✅
 
+      If a wanted email already landed in your **Spam** folder, clicking **Not spam** rescues that message, moves it to your **Inbox**, and trains Fastmail's personal spam filter for future emails.
 
-      Fastmail provides multiple ways to manage your contacts:
+      ### On a computer 💻
 
+      1. Open [Fastmail](https://app.fastmail.com/) on your computer
+      2. Click **Spam** in the left folder list
+      3. Select or open the email you want to keep
+      4. Click **Not spam** in the toolbar at the top
 
-      - **Direct Addition:** Add contacts via the **Contacts** screen by
-      clicking **New contact** and entering details.
+      ### In the Fastmail mobile app 📱
 
-      - **Adding via Email Composition:** When composing an email, Fastmail
-      suggests contacts based on what you type.
+      1. Open the **Fastmail** app on your phone or tablet
+      2. Open the folder menu and tap **Spam**
+      3. Open the email you want to keep
+      4. Tap **Not spam** in the toolbar
+  - type: markdown
+    compact: true
+    content: |
+      ## Create a rule to organize trusted emails ⚙️
 
-      - **Adding from Within an Email:** View a message, click **Show details,**
-      and click the sender's email address. In the menu that opens, click **Add
-      to contacts**.
+      Mail **Rules** let you automatically file, label, or pin messages from a sender or domain. **Important:** Fastmail checks Spam Protection before Rules run, so always add the sender to **Contacts** first if their emails are going to **Spam**.
 
-      - **Other Actions:** The drop down menu provides options such as copy the
-      address to your clipboard, copy the name and address, compose a message to
-      them, invite them to an event, and search your mail for correspondence
-      with that address. These actions can also be done from the People tab of
-      the sidebar.
+      ### On a computer 💻
 
+      1. Open [Fastmail](https://app.fastmail.com/) on your computer
+      2. Open **Settings** and click **Filters & Rules**
+      3. Click **Create rule**
+      4. Set the **From** condition to <strong data-sender-placeholder>the sender's email address</strong> (or `@example.com`)
+      5. Choose **Move to** and select **Inbox** (or choose **Pin** to keep it visible), then click **Save**
+  - type: markdown
+    compact: true
+    content: |
+      ## Adjust your Spam protection level (last resort) ⚠️
 
-      Using these tips, take control of your Fastmail inbox and keep the
-      spammers away!
+      If too many wanted emails are flagged as spam, check that your account is on **Standard** rather than **Aggressive** spam protection. On **Aggressive**, Fastmail permanently deletes messages with very high spam scores instead of putting them in **Spam**.
+
+      ### On a computer 💻
+
+      1. Open [Fastmail](https://app.fastmail.com/) on your computer
+      2. Open **Settings** and click **Filters & Rules**
+      3. Find **Spam protection** and click **Advanced settings**
+      4. Select **Standard** (or adjust your **Custom** threshold) and click **Save**
+  - type: markdown
+    compact: true
+    content: |
+      ## For more help 🤔
+
+      **Receiving emails:** Visit the [Fastmail Help Center](https://www.fastmail.help/hc/en-us) or read Fastmail's guide on [how to stop spam and manage filters](https://www.fastmail.com/how-to/stop-spam/).
+
+      **Sending emails:** If you send emails to Fastmail recipients and need delivery guidance, visit [Fastmail Support](https://www.fastmail.com/support/) or search bounce and sender troubleshooting in the [Fastmail Help Center](https://www.fastmail.help/hc/en-us).
   - type: snippet
     reference: guide-feedback
 ---

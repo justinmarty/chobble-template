@@ -359,6 +359,30 @@
     display: none;
   }
 
+  footer {
+    --color-bg: #fff2a7;
+    --color-card-bg: #fff;
+    --color-text: #000;
+    --color-text-muted: #333;
+
+    border-block-start: var(--border);
+    color: var(--color-text);
+    background: #ececec;
+
+    p {
+      max-inline-size: $width-default;
+      margin-inline: auto;
+    }
+
+    a:not(.btn) {
+      color: var(--color-link);
+
+      &:hover {
+        color: var(--color-link-hover);
+      }
+    }
+  }
+
   @media (prefers-reduced-motion: reduce) {
     .sender-chip__tip {
       transition: none;

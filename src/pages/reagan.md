@@ -1,72 +1,71 @@
 ---
-name: How to white list in Reagan Mail (updated for 2022)
-meta_title: How to white list in Reagan Mail (updated for 2022)
-meta_description: Reagan Email uses a spam filtering system that inspects
-  incoming email for malicious or illegitimate content and delivers the messages
-  to your Spam...
+name: How to whitelist in Reagan Mail (updated for 2026)
+meta_title: How to whitelist in Reagan Mail (updated for 2026)
+meta_description: Learn how to whitelist a sender in Reagan Mail using your Safelist, Contacts, and Not Spam so important emails always reach your inbox.
 permalink: /reagan/
 blocks:
   - type: include
     file: sender-banner.html
   - type: split-html
     compact: true
-    content: >-
-      # How to white list in Reagan Mail (updated for 2022)
+    content: |
+      # How to whitelist in Reagan Mail (updated for 2026)
 
+      Reagan Mail (`@reagan.com`) uses automatic spam filtering that can occasionally route wanted messages to your **Spam** folder by mistake. Adding a trusted sender or domain to your **Safelist** (also called a whitelist or allowlist) keeps their emails in your inbox.
 
-      Reagan Email uses a spam filtering system that inspects incoming email for
-      malicious or illegitimate content and delivers the messages to your Spam
-      folder or Inbox accordingly. Sometimes, this system will make a mistake by
-      sending a message to your Spam folder that you actually want delivered to
-      your Inbox. If you’re using email from Reagan Mail and not receiving email
-      from certain senders, there’s a couple things you can do to ensure
-      messages from trusted senders are delivered to your Inbox by customizing
-      your spam filtering settings using the methods such as adding an email
-      address to your Safelist.
-    figure_html: <nav class="table-of-contents" data-toc-levels="2,3"><h2
-      class="toc-title">On this page</h2></nav>
+      Follow the steps below **on a computer** so messages from <strong data-sender-placeholder>the sender's email address</strong> reach your inbox. Adding the sender to your **Safelist** is the strongest option.
+    figure_html: <nav class="table-of-contents" data-toc-levels="2,3"><h2 class="toc-title">On this page</h2></nav>
   - type: markdown
     compact: true
-    content: >-
-      ## What is a Safelist?
+    content: |
+      ## Add the sender to your Safelist ⭐
 
+      Adding an email address or domain to your **Safelist** (also known as a whitelist or trusted senders list) tells Reagan Mail to deliver their messages to your **Inbox** instead of routing them to Spam.
 
-      Adding an address to your Safelist creates a rule that moves any message
-      flagged as spam from the address you safelisted to the Inbox so that you
-      do not miss the message. This safelist may also be called a white list or
-      trusted senders list.
+      ### On a computer 💻
+
+      Reagan Mail does not have a dedicated mobile app, so Safelist settings are managed on a computer.
+
+      1. Open [Reagan Mail](https://webmail.reagan.com/) on your computer and sign in
+      2. Click your email address in the top-right corner and select **Settings**
+      3. Click **Spam Settings** on the left side of the settings window, then click the **Safelist** tab
+      4. Under **Safelisted Domains & Email Addresses**, click **Add**
+      5. Under **Enter a domain or email address**, enter <strong data-sender-placeholder>the sender's email address</strong> (or a domain such as `example.com`) and click **Add**
+      6. Confirm the address appears under **Safelisted Domains & Email Addresses**, then click **Save**
   - type: markdown
     compact: true
-    content: >-
-      ## Add a sender to your safelist
+    content: |
+      ## Add the sender to your Contacts 👤
 
+      Saving a sender in your **Contacts** (address book) records them as a known contact alongside your Safelist settings.
 
-      1. Log in to your [Reagan Mail](https://webmail.reagan.com/)account
+      ### On a computer 💻
 
-      2. Select your email address in the upper-right corner, then select
-      **Settings** from the menu.
+      1. Open [Reagan Mail](https://webmail.reagan.com/) on your computer and sign in
+      2. Open **Contacts** from the navigation bar
+      3. Click **New Contact** (or **Add Contact**)
+      4. Enter the sender's name and <strong data-sender-placeholder>the sender's email address</strong>, then click **Save**
+  - type: markdown
+    compact: true
+    content: |
+      ## Mark an email as Not Spam ✅
 
-         ![Screen shot of the settings menu](/images/guides/reagan-1-safelist-settings.png)
-      3. Select **Spam Settings** on the left-hand side of the pop-up box, and
-      then select the **Safelist** tab
+      If a wanted email already landed in your **Spam** or **Junk** folder, marking it as **Not Spam** (or moving it back to your **Inbox**) rescues the message and helps train the filter for future emails.
 
-         ![Screen shot of the settings window](/images/guides/reagan-2-settings-safelist.png)
-      4. Under the **Safelisted Domains & Email Addresses** box, select the
-      **Add** button
+      ### On a computer 💻
 
-      5. Enter the email address you want to safelist in the field under **Enter
-      a domain or email address**, and then select the **Add** button
+      1. Open [Reagan Mail](https://webmail.reagan.com/) on your computer and sign in
+      2. Click the **Spam** (or **Junk**) folder in the left folder list
+      3. Select the email you want to keep
+      4. Click **Not Spam** (or **Not Junk**) in the toolbar—or move the email back to your **Inbox**
+  - type: markdown
+    compact: true
+    content: |
+      ## For more help 🤔
 
-         ![safelist_domain](/images/guides/reagan-3-safelist-domain.png)
-      6. Confirm the correct email address is now listed in the box under
-      **Safelisted Domains & Email Addresses** and then select the **Save**
-      button
+      **Receiving emails:** Visit [Reagan.com](https://www.reagan.com/) or email `Support@Reagan.com` for help with your `@reagan.com` mailbox and spam settings.
 
-
-      Once you've done this, email messages from that sender should no longer
-      end up in your spam folder. If you need more help with your Reagan.com
-      email account, see the [Reagan Mail support
-      site](https://reagan.zendesk.com/home).
+      **Sending emails:** Reagan Mail does not publish a separate public postmaster portal. Senders troubleshooting delivery to `@reagan.com` addresses should verify their sending configuration and visit [Reagan.com](https://www.reagan.com/) or email `Support@Reagan.com` if needed.
   - type: snippet
     reference: guide-feedback
 ---

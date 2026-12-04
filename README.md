@@ -31,12 +31,16 @@ Pagefind) and hosted on **Cloudflare Workers + Workers Static Assets + D1**.
     visitor taps **Report outdated guide**.
   - `POST /api/provider-request` — records requested missing providers from
     `/other/` with `request_count` deduplication and honeypot filtering.
-- **Edge Redirects & Ads:**
+- **Edge Redirects, Ads & Analytics:**
   [src/assets/root/\_redirects](src/assets/root/_redirects) preserves query
-  parameters across legacy WordPress 301 redirects, and
-  [src/assets/root/ads.txt](src/assets/root/ads.txt) +
-  [head-scripts.html](src/_includes/head-scripts.html) publish AdSense metadata
-  and production script tags (`WORKERS_CI=1` or `ENABLE_EXTERNAL_SCRIPTS=1`).
+  parameters across legacy WordPress 301 redirects (and Cloudflare edge rules
+  redirect `www.whitelist.guide` to `https://whitelist.guide` with `?sender=`
+  preserved). [src/assets/root/ads.txt](src/assets/root/ads.txt) and
+  [head-scripts.html](src/_includes/head-scripts.html) publish Google AdSense
+  Auto Ads (`ca-pub-4065297368284944`, suppressed on `no_index` pages such as
+  `/404.html`), EEA/UK/CH Consent Mode v2 defaults, and Google Analytics 4
+  (`G-LXGJBXMXME`) with `?sender=` PII scrubbing on production builds
+  (`WORKERS_CI=1` or `ENABLE_EXTERNAL_SCRIPTS=1`, gated to `whitelist.guide`).
 
 ## Local Development
 

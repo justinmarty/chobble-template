@@ -2,6 +2,7 @@
  * Client-side ?sender= URL parameter validation, link propagation,
  * placeholder replacement, and accessible click-to-copy badges.
  */
+import { trackEvent } from "#public/utils/analytics.js";
 import { bindCustomCommand } from "#public/utils/command.js";
 import { createElement } from "#public/utils/dom.js";
 
@@ -43,12 +44,15 @@ const copyTargetText = async (button, target) => {
   const text = target?.textContent?.trim();
   if (!text || !navigator.clipboard?.writeText) {
     reportCopy(button, false);
+    trackEvent("copy_sender", { copy_ok: false });
     return;
   }
   const settled = await Promise.allSettled([
     navigator.clipboard.writeText(text),
   ]);
-  reportCopy(button, settled[0].status === "fulfilled");
+  const ok = settled[0].status === "fulfilled";
+  reportCopy(button, ok);
+  trackEvent("copy_sender", { copy_ok: ok });
 };
 
 export const initSenderParam = () => {

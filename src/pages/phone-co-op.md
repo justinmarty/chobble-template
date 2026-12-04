@@ -1,64 +1,105 @@
 ---
-name: How to whitelist in The Phone Co-Op Webmail
-meta_title: How to whitelist in The Phone Co-Op Webmail
-meta_description: If you're using webmail from The Phone Co-op (part of The
-  Midcounties Co-operative) and email messages are ending up in your Spam folder
-  that you don't...
+name: How to whitelist in Your Co-op (The Phone Co-op) Webmail (updated for 2026)
+meta_title: How to whitelist in Your Co-op (The Phone Co-op) Webmail (updated for 2026)
+meta_description: Learn how to whitelist a sender in Your Co-op and The Phone Co-op Webmail using Trusted Senders, mail.coop settings, Filters, Contacts, and Not Spam.
 permalink: /phone-co-op/
 blocks:
   - type: include
     file: sender-banner.html
   - type: split-html
     compact: true
-    content: >-
-      # How to whitelist in The Phone Co-Op Webmail
+    content: |
+      # How to whitelist in Your Co-op (The Phone Co-op) Webmail (updated for 2026)
 
+      **Your Co-op Broadband** and **The Phone Co-op** email accounts (including `@myphone.coop`, `@phonecoop.coop`, `@cooptel.net`, `@3-c.coop`, `@good.co.uk`, and `@poptel.org`) have been moving to **mail.coop** (`webmail.mail.coop` and `mail.mail.coop`), while some legacy mailboxes still use **Open-Xchange App Suite** (`webmail.myphone.coop`). Both platforms use automatic spam filters that can occasionally send wanted emails to your Spam or Junk folder by mistake.
 
-      If you're using webmail from The Phone Co-op (part of The Midcounties
-      Co-operative) and email messages are ending up in your Spam folder that
-      you don't want there, you can add email addresses to your trusted senders
-      list (also known as a white list or safe sender list) to keep that from
-      happening. Messages sent from your trusted senders will not be sent to
-      your Spam folder.
-    figure_html: <nav class="table-of-contents" data-toc-levels="2,3"><h2
-      class="toc-title">On this page</h2></nav>
+      Follow the steps below **on a computer** to whitelist <strong data-sender-placeholder>the sender's email address</strong> using your allowlist, filter rules, contacts, or Not Spam controls.
+    figure_html: <nav class="table-of-contents" data-toc-levels="2,3"><h2 class="toc-title">On this page</h2></nav>
   - type: markdown
     compact: true
-    content: >-
-      ## Add an email address to the trusted senders list
+    content: |
+      ## Add the sender to Trusted Senders or mail.coop allowlist ⭐
 
+      Adding a trusted sender or domain to your allowlist (also called **Trusted Senders**) tells the spam filter to deliver their messages to your inbox. Only add addresses or domains you genuinely trust, because trusted entries bypass normal spam checks.
 
-      When making entries into the whitelist, several security measures are
-      circumvented. Only enter email addresses or domain names in the whitelist
-      if you absolutely trust messages from them.
+      ### On a computer 💻
 
+      **If your account has moved to mail.coop:**
 
-      1. **Sign into** your [Phone Coop webmail
-      account](https://webmail.myphone.coop/appsuite/) on the web
+      1. Open [mail.coop Account Management](https://mail.mail.coop/) on your computer and sign in with your email address and password
+      2. Open your mailbox spam filter or allowlist settings and add <strong data-sender-placeholder>the sender's email address</strong> (or a domain such as `example.com`)
+      3. Save your changes
 
-      2. Select the **Settings icon** ⚙️found in the top-right
+      **If your account uses legacy Phone Co-op Webmail (Open-Xchange App Suite):**
 
-      *On mobile*, select your profile icon first, then **Settings**
+      1. Open [Phone Co-op Webmail](https://webmail.myphone.coop/appsuite/) on your computer and sign in
+      2. Click the **Settings** gear icon in the top-right corner *(on a mobile browser, tap your profile icon first, then **Settings**)*
+      3. Click **Security** (or click **All settings** → **Mail** → **Access Lists** on newer builds)
+      4. Under **Mail**, find **Always trust mails from the following senders** and enter <strong data-sender-placeholder>the sender's email address</strong> (or a domain such as `example.com`, separating multiple entries with a comma)
+  - type: markdown
+    compact: true
+    content: |
+      ## Create a filter rule to keep emails in your Inbox ⚙️
 
-         ![Phone Co-Op settings menu](/images/guides/phone-co-op-1-open-xchange-settings-desktop.jpg)
-      3. Select **Security**
+      Creating a mail filter automatically routes emails from a specific sender or entire domain (such as `@example.com`) into your **Inbox** so they stay easy to find.
 
-      4. Under the **Mail** heading, in the box under **Always trust mails from
-      the following senders**, enter the email addresses of the sender(s) and/or
-      domains you want to treat as trusted
+      ### On a computer 💻
 
-         ![open-xchange-whitelist-setting2](/images/guides/phone-co-op-2-open-xchange-whitelist-setting2.jpg)
+      **On mail.coop Webmail (SOGo):**
 
-         When entering multiple addresses or domain names, separate the entries with a comma.
+      1. Open [mail.coop Webmail](https://webmail.mail.coop/) on your computer and sign in
+      2. Click the **Preferences** gear icon
+      3. Select **Mail**, then open **Filters**
+      4. Create a new filter matching **From** with <strong data-sender-placeholder>the sender's email address</strong> (or `@example.com`) and set it to keep or move matching emails to **Inbox**
+      5. Save the filter
 
-      All email messages from senders who are recorded in the whitelist, are
-      treated as follows:
+      **On legacy Phone Co-op Webmail (Open-Xchange App Suite):**
 
-      ▪ The message is **not** treated as **unwanted**
+      1. Open [Phone Co-op Webmail](https://webmail.myphone.coop/appsuite/) on your computer
+      2. Click the **Settings** gear icon in the top-right corner and select **All settings** (or **Settings**)
+      3. Click **Mail**, then click **Filter Rules**
+      4. Click **Add new rule**, match **From** against <strong data-sender-placeholder>the sender's email address</strong> (or `@example.com`), and choose **Move to folder** → **Inbox**
+      5. Click **Save**
+  - type: markdown
+    compact: true
+    content: |
+      ## Add the sender to your Contacts 👤
 
-      ▪ The email source **is** labeled as **trustworthy**
+      Saving a sender in your webmail address book records their details alongside your allowlist and filter settings.
 
-      ▪ Externally linked images are immediately loaded and displayed
+      ### On a computer 💻
+
+      1. Open [mail.coop Webmail](https://webmail.mail.coop/) (or [Phone Co-op Webmail](https://webmail.myphone.coop/appsuite/)) on your computer and sign in
+      2. Open **Contacts** (or **Address Book**) in the navigation bar
+      3. Create a new contact with the sender's name and <strong data-sender-placeholder>the sender's email address</strong>, then save
+  - type: markdown
+    compact: true
+    content: |
+      ## Mark an email as Not Spam ✅
+
+      If a wanted email already landed in your **Spam** or **Junk** folder, marking it as **Not Junk** or **Not spam** moves it back to your inbox and helps train the filter for future messages.
+
+      ### On a computer 💻
+
+      **On mail.coop Webmail (SOGo):**
+
+      1. Open [mail.coop Webmail](https://webmail.mail.coop/) on your computer
+      2. Click the **Junk** (or **Spam**) folder in the left folder list
+      3. Select the email you want to keep and click **Not Junk** in the toolbar (or move it back to **Inbox**)
+
+      **On legacy Phone Co-op Webmail (Open-Xchange App Suite):**
+
+      1. Open [Phone Co-op Webmail](https://webmail.myphone.coop/appsuite/) on your computer
+      2. Click the **Spam** folder in the left folder list
+      3. Select the email you want to keep and click **Not spam** in the toolbar
+  - type: markdown
+    compact: true
+    content: |
+      ## For more help 🤔
+
+      **Receiving emails:** Visit [mail.coop](https://mail.coop/) for cooperative email platform details, [Your Co-op Broadband Support](https://broadband.yourcoop.coop/help-resources/contact-us/) for Phone Co-op mailbox help, or [Open-Xchange App Suite Documentation](https://documentation.open-xchange.com/) for legacy webmail features.
+
+      **Sending emails:** Your Co-op and mail.coop do not publish a separate public postmaster portal. Senders troubleshooting delivery should check their sending configuration and contact [Your Co-op Broadband Support](https://broadband.yourcoop.coop/help-resources/contact-us/) if needed.
   - type: snippet
     reference: guide-feedback
 ---

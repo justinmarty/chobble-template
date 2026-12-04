@@ -1,123 +1,84 @@
 ---
-name: How to whitelist in Charter email (updated for 2025)
-meta_title: How to whitelist in Charter email (updated for 2025)
-meta_description: Is your Spectrum Webmail sending important emails to the spam
-  folder? You're not alone. Email is a crucial communication tool, but its
-  widespread use...
+name: How to whitelist in Charter (Spectrum) Email (updated for 2026)
+meta_title: How to whitelist in Charter (Spectrum) Email (updated for 2026)
+meta_description: Learn how to whitelist a sender in Charter Spectrum Webmail using Safe Senders, Filters, Blocked Senders, and Not Spam so emails reach your inbox.
 permalink: /charter/
 blocks:
   - type: include
     file: sender-banner.html
   - type: split-html
     compact: true
-    content: >-
-      # How to whitelist in Charter email (updated for 2025)
+    content: |
+      # How to whitelist in Charter (Spectrum) Email (updated for 2026)
 
+      Charter, Spectrum, Time Warner Cable (`@twc.com`), Road Runner (`@rr.com`, `@roadrunner.com`), Bright House (`@brighthouse.com`), and Bresnan (`@bresnan.net`) email accounts all use **Spectrum Webmail** (including `@charter.net` and `@spectrum.net` addresses). Spectrum's spam filter sometimes routes wanted emails to your **Spam** folder by mistake, and adding a trusted sender to your **Safe Senders** list (also called a whitelist or allowlist) keeps their messages in your inbox.
 
-      Is your Spectrum Webmail sending important emails to the spam folder?
-      You're not alone. Email is a crucial communication tool, but its
-      widespread use makes it a prime target for unwanted messages, or spam.
-      Email providers use filters to distinguish legitimate email (often called
-      "ham") from spam. This guide will help you manage your Spectrum Webmail
-      spam filter so you don't miss important messages.
-
-
-      Spam filters are essential for managing the constant flow of unwanted
-      emails, but mistakes happen.  It's frustrating when legitimate emails end
-      up in the spam folder. Spectrum Webmail employs spam filtering to protect
-      you from unwanted and malicious messages.  This guide will show you how to
-      prevent important emails from being marked as spam. You can mark messages
-      as "not junk," add senders to your safe sender list (whitelist), or even
-      change your settings to deliver all messages to your inbox. Let's explore
-      these options.
-    figure_html: <nav class="table-of-contents" data-toc-levels="2,3"><h2
-      class="toc-title">On this page</h2></nav>
+      Because Spectrum Webmail does not offer a dedicated mobile email app, follow the steps below **on a computer** so emails from <strong data-sender-placeholder>the sender's email address</strong> reach your inbox. Adding the sender to your **Safe Senders** list is the strongest option.
+    figure_html: <nav class="table-of-contents" data-toc-levels="2,3"><h2 class="toc-title">On this page</h2></nav>
   - type: markdown
     compact: true
-    content: >-
-      ## Add an Email Address to Your Spectrum Safe Sender List
+    content: |
+      ## Add the sender to your Spectrum Safe Senders list ⭐
 
+      Addresses and domains on your **Safe Senders** list bypass Spectrum Webmail's automatic spam filter so future messages arrive in your inbox.
 
-      The best way to ensure important emails don't go to your junk folder is to
-      add the sender's address to your Spectrum safe sender list. If an email is
-      already in your junk folder, marking it as "not spam" helps the filter
-      learn which messages you want to receive.
+      ### On a computer 💻
 
+      Spectrum Webmail does not have a dedicated mobile email app, so manage Safe Senders on a computer.
 
-      ### Add Email to Safe Sender List
-
-
-      Email addresses and domains on your safe sender list will bypass the spam
-      filter and always be delivered to your inbox.
-
-
-      1. **Sign in** to your [**Spectrum (Charter)
-      Email**](http://webmail.spectrum.net/) account.
-
-      2. Select the **Settings** tab (top).
-
-         ![Spectrum webmail settings tab location](/images/guides/charter-1-spectrum-webmail-settings.jpg)
-      3. Select **Filters & Blocked Senders** from the left navigation.
-
-      4. Under the **Safe Senders** header, enter the sender's email address or
-      domain in the box under **Email Address or Domain**.
-
-      5. Select the **Add** button.
-
-         ![How to add sender to Spectrum webmail safe senders](/images/guides/charter-2-spectrum-webmail-safe-senders-box.jpg)
-
-      ### Mark Email as "Not Spam"
-
-
-      If an email is already in your spam folder, marking it as "Not Spam" moves
-      it to your inbox and helps Spectrum's filter learn from its mistake.
-
-
-      1. Sign into your Spectrum webmail account from a computer.
-
-      2. Select the **Spam** folder from the left navigation.
-
-      3. Select the box next to the email(s) you want to mark as legitimate.
-
-      4. Choose the **Mark As** button at the top, and then select **Not Spam**.
-
-      5. Answer **Yes** to the confirmation prompt.
-
-
-      The message will be moved to your inbox. *Note*: Only email that has been
-      read can be flagged.
+      1. Open [Spectrum Webmail](https://webmail.spectrum.net/) on your computer and sign in
+      2. Click the **Settings** tab at the top
+      3. Click **Filters & Blocked Senders** in the left menu
+      4. Under **Safe Senders**, enter <strong data-sender-placeholder>the sender's email address</strong> (or a domain such as `@example.com`)
+      5. Click **Add**, and click **Save** if prompted
   - type: markdown
     compact: true
-    content: >-
-      ## "Nuclear Option": Get Rid of the Spam Filter
+    content: |
+      ## Create a filter to route emails to your Inbox ⚙️
 
+      Custom **Filters** automatically sort incoming emails from a specific sender or domain (such as `@example.com`) straight into your **Inbox**.
 
-      This option doesn't eliminate the spam folder, but it changes how your
-      account handles potential spam. By changing this setting, ***all***
-      messages, both legitimate and spam, are delivered directly to your inbox.
-      Consider this option if other methods fail, or if you want to ensure you
-      see every message immediately, regardless of whether it's marked as spam.
-      This way, you can manually verify each email.
+      ### On a computer 💻
 
+      1. Open [Spectrum Webmail](https://webmail.spectrum.net/) on your computer
+      2. Click the **Settings** tab at the top and click **Filters & Blocked Senders** in the left menu
+      3. Open **Filters** (or **Filter Rules**) and click to create a new rule
+      4. Set the condition to match <strong data-sender-placeholder>the sender's email address</strong> (or `@example.com`) as the sender
+      5. Choose **Inbox** as the destination folder and click **Save**
+  - type: markdown
+    compact: true
+    content: |
+      ## Check your Blocked Senders list ⛔
 
-      1. **Sign in** to your [**Spectrum (Charter)
-      Email**](http://webmail.spectrum.net/) account.
+      If emails from a trusted sender never show up in your inbox or Spam folder, check your **Blocked Senders** list to make sure their address or domain was not blocked by mistake.
 
-      2. Select the **Settings** tab (top).
+      ### On a computer 💻
 
-         ![Spectrum webmail settings tab location](/images/guides/charter-1-spectrum-webmail-settings.jpg)
-      3. Select **Filters & Blocked Senders** from the left navigation.
+      1. Open [Spectrum Webmail](https://webmail.spectrum.net/) on your computer
+      2. Click the **Settings** tab at the top and click **Filters & Blocked Senders** in the left menu
+      3. Open **Blocked Senders** and review the list for <strong data-sender-placeholder>the sender's email address</strong> or their domain
+      4. Remove any entry you want to allow and click **Save** if prompted
+  - type: markdown
+    compact: true
+    content: |
+      ## Mark an email as Not Spam ✅
 
-      4. Scroll down on the right side to the **Spam** header.
+      If a wanted email has already landed in your **Spam** folder, marking it as **Not Spam** moves it back to your inbox and helps train Spectrum's filter for future messages. Spectrum automatically deletes messages in **Spam** after 14 days, so check it regularly.
 
-      5. Select your preferred option. We recommend selecting **Prefix the email
-      subject with the text "SPAM:" and deliver to inbox.** This makes it easier
-      to identify and manage spam manually.
+      ### On a computer 💻
 
-         ![Spectrum spam filter options](/images/guides/charter-3-screenshot-2021-01-25-at-8-58-34-pm.png)
+      1. Open [Spectrum Webmail](https://webmail.spectrum.net/) on your computer
+      2. Click **Spam** in the left folder list
+      3. Check the box next to the email you want to rescue
+      4. Click **Mark As** at the top, select **Not Spam**, and confirm **Yes** if prompted
+  - type: markdown
+    compact: true
+    content: |
+      ## For more help 🤔
 
-      Now, all email, including potential spam, will be delivered to your inbox,
-      allowing you to review and manage it directly.
+      **Receiving emails:** For more help with Spectrum Webmail allowlists and spam filtering, visit Spectrum's guides on [blocked and safe senders](https://www.spectrum.net/support/internet/blocked-and-safe-senders-spectrum-email) and [spam and email virus protection](https://www.spectrum.net/support/internet/protection-spam-and-email-viruses).
+
+      **Sending emails:** If you send emails to Spectrum, Charter, Time Warner, Road Runner, Bright House, or Bresnan addresses and need delivery guidance, visit [Charter Postmaster Services](https://www.spectrum.net/support/internet/charter-postmaster-services).
   - type: snippet
     reference: guide-feedback
 ---

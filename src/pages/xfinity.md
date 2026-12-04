@@ -1,161 +1,102 @@
 ---
-name: How to white list in Xfinity (Comcast) Email
-meta_title: How to white list in Xfinity (Comcast) Email
-meta_description: Your Comcast email spam filter works hard every day to keep
-  unwanted messages from filling your inbox. Without the spam filter doing its
-  job, your...
+name: How to whitelist in Xfinity (Comcast) Email (updated for 2026)
+meta_title: How to whitelist in Xfinity (Comcast) Email (updated for 2026)
+meta_description: Learn how to whitelist a sender in Xfinity (Comcast) Email using Yahoo Mail, Xfinity Connect Filter Rules, and Not Spam so emails reach your inbox.
 permalink: /xfinity/
 blocks:
   - type: include
     file: sender-banner.html
   - type: split-html
     compact: true
-    content: >-
-      # How to white list in Xfinity (Comcast) Email
+    content: |
+      # How to whitelist in Xfinity (Comcast) Email (updated for 2026)
 
+      Comcast is upgrading `@comcast.net` email accounts to **Yahoo Mail** in phases during 2025–2026, while accounts not yet moved continue using **Xfinity Connect** (`connect.xfinity.com`). Both systems filter incoming spam automatically, and legacy Xfinity Connect **Filter Rules** do not transfer automatically when an account upgrades to Yahoo Mail.
 
-      Your Comcast email spam filter works hard every day to keep unwanted
-      messages from filling your inbox. Without the spam filter doing its job,
-      your email inbox would quickly become useless as legitimate messages
-      become buried under a mount of junk mail. Xfinity/Comcast Mail use a
-      variety to block and filter spam. The job of the spam filter is done
-      behind the scenes and is done so well it often goes unnoticed, that is
-      until you aren't receiving messages you're expecting to see. Here, we
-      cover a couple things you can do if you find messages you want to receive
-      are ending up in the spam/junk folder such as marking the message as
-      **[not spam](#mark-messages-as-not-spam)** and using **[email filters](#create-email-filters).**
-    figure_html: <nav class="table-of-contents" data-toc-levels="2,3"><h2
-      class="toc-title">On this page</h2></nav>
+      Follow the steps below **on a computer** so emails from <strong data-sender-placeholder>the sender's email address</strong> reach your inbox. Because Xfinity Connect does not offer a normal safe senders list, marking messages as **Not Spam** and setting up **Filter Rules** are the main options before your account moves to Yahoo Mail.
+    figure_html: <nav class="table-of-contents" data-toc-levels="2,3"><h2 class="toc-title">On this page</h2></nav>
+  - type: callout
+    variant: info
+    icon: hugeicons:information-circle
+    compact: true
+    name: Already upgraded your @comcast.net email to Yahoo Mail?
+    content: If your `@comcast.net` account has already transitioned to Yahoo Mail, legacy Xfinity Connect rules no longer apply. Follow our [Yahoo Mail guide](/yahoo/) to whitelist senders using **Contacts** and **Not Spam**.
   - type: markdown
     compact: true
-    content: >-
-      ## Mark messages as Not Spam
+    content: |
+      ## Mark an email as Not Spam ✅
 
+      If a wanted email already landed in your **Spam** folder in Xfinity Connect, marking it as **Not Spam** moves it back to your inbox and teaches the filter to trust future messages from that sender. Xfinity automatically deletes emails in **Spam** after 7 days, so check it regularly.
 
-      Xfinity Connect email lets you set spam blockers with a Comcast email spam
-      filter. Spam Filtering places emails designated as spam in a separate Spam
-      folder. You should check your Spam folder regularly to see if any
-      legitimate email was marked as spam by accident. If you do find a message
-      in Spam that you want to go to your inbox, follow these instructions:
+      ### On a computer 💻
 
-
-      1. [Sign into your Comcast / Xfinity Email
-      account](https://xfinityconnect.mail.comcast.net/) from a computer
-
-      2. Select **Email**
-
-         ![email icon](/images/guides/xfinity-1-image.png)
-      3. Select the **Spam** folder
-
-      4. Find and select the desired message
-
-      5. From the toolbar at the top, select the **Not Spam** button
+      1. Open [Xfinity Connect](https://connect.xfinity.com/) on your computer and sign in with your Xfinity ID and password
+      2. Click the **Email** envelope icon in the top navigation bar
+      3. Click **Spam** in the left folder list
+      4. Select the email you want to keep
+      5. Click **Not Spam** in the toolbar at the top
   - type: markdown
     compact: true
-    content: >-
-      ## A note about the Email Safe List
+    content: |
+      ## Create a filter rule in Xfinity Connect ⚙️
 
+      Custom **Filter Rules** automatically move messages from a specific email address or domain (such as `example.com`) into your **Inbox**. **Important:** Xfinity Connect checks incoming messages for spam *before* your Filter Rules run, so a rule cannot pull an email out of **Spam** on its own—mark messages as **Not Spam** too.
 
-      **It's not quite what it seems**
+      ### On a computer 💻
 
-
-      In your Xfinity Connect settings, you may come across the **Email Safe
-      List** and this may sound like a "safe senders" or a "white list", but
-      it's a little different in one very important way. The Email Safe List
-      allows you to set the email address from which you want to receive email
-      messages and messages from *any other email address* will be rejected
-      altogether. In other words, email messages from senders that are ***not
-      included*** in the Email Safe List will never be seen, in spam or
-      otherwise. You likely don't want to use this feature.
+      1. Open [Xfinity Connect](https://connect.xfinity.com/) on your computer and sign in
+      2. Click the **Gear** icon in the top-right corner and select **Email Settings**
+      3. Click **Mail** in the left menu, then click **Filter Rules**
+      4. Click **Add new rule**
+      5. Enter a name for your filter in the **Rule name** field
+      6. Under **Conditions**, click **Add condition** and choose **sender/from**
+      7. Choose **Is exactly** for a single address, or **Contains** for a domain such as `example.com`
+      8. Enter <strong data-sender-placeholder>the sender's email address</strong> (or `example.com`) in the text field
+      9. Under **Actions**, click **Add action** and choose **Move to folder**
+      10. Select **Inbox** and click **Save**
   - type: markdown
     compact: true
-    content: >-
-      ## Create email filters
+    content: |
+      ## Avoid the Email Safe List lockdown setting ⚠️
 
+      Unlike most providers, Xfinity Connect's **Email Safe List** is **not** a normal safe senders list. Turning on **Use email safe list** locks down your inbox so Xfinity **rejects every email** from anyone not on that list—those messages will not even appear in your **Spam** folder.
 
-      To help keep wanted messages out of your spam folder, you can also set up
-      email filters within your Comcast email account. An email filter can help
-      keep certain messages from being sent to spam based on rules (also called
-      "conditions") you set.
+      ### On a computer 💻
 
-
-      There are two parts to a filter: the **condition** (or "rule"), which
-      determines if an email is affected by the filter, and the **action**,
-      which determines what to do with the email.
-
-
-      **To create an Email Filter**
-
-
-      1. [Sign into your Comcast / Xfinity Email
-      account](https://xfinityconnect.mail.comcast.net/) from a computer
-
-      2. In **Xfinity Connect**, select the **Gear** icon on the top-right of
-      the navigation bar and then select **Settings**.
-
-      3. Select **Filter Rules** on the left
-
-      4. Select the **Add new rule** button
-
-         ![On left menu, Filter Rules is highlighted. Add new rule is blue button to far right.](/images/guides/xfinity-2-how11365-8172020-06a.png)
-      5. Enter a name for the filter in the **Rule name** field (this can be
-      anything you want)
-
-         ![Create new rule screen.](/images/guides/xfinity-3-how11365-8172020-07.png)
-      6. Under **Conditions**, select **Add condition**
-
-      7. Choose **sender/from**.
-
-         ![Add condition drop down.](/images/guides/xfinity-4-how11365-8172020-08.png)
-      8. Choose **Is exactly** if you know the one exact email address you want
-      to add, or select **Contains** if you know just part of the email address
-      (e.g. just the *domain.com* part)
-
-         ![Conditions drop down](/images/guides/xfinity-5-how11365-8172020-09.png)
-      9. In the text field, enter the email address (if you selected "is
-      exactly") or part of the email address (if you selected "contains")
-
-      10. Under **Actions**, select **Add action**, and then select **Move to
-      folder**
-
-          ![Add drop down menu](/images/guides/xfinity-6-how11365-8172020-10.png)
-      11. Select **Inbox** as the folder
-
-      12. Select **Save**
+      1. Open [Xfinity Connect](https://connect.xfinity.com/) on your computer and sign in
+      2. Click the **Gear** icon in the top-right corner and select **Email Settings**
+      3. Click **Mail** in the left menu, then click **Advanced Settings**
+      4. Under **Use email safe list** (or **Email Safe List**), make sure the box stays **unchecked** unless you intentionally want an allow-only inbox
   - type: markdown
     compact: true
-    content: >-
-      ## Last resort - turn off spam filtering
+    content: |
+      ## Turn off spam filtering (last resort) ⚠️
 
+      Only if nothing else works—and you are comfortable sorting through spam manually—you can turn off spam filtering in Xfinity Connect. This sends all messages, including unwanted spam, straight to your inbox.
 
-      This last option should be used if nothing else has worked and you're
-      absolutely certain you're okay with weeding through spam to find
-      legitimate messages. You may only want to use this option if you receive a
-      small amount of spam.
+      ### On a computer 💻
 
+      1. Open [Xfinity Connect](https://connect.xfinity.com/) on your computer and sign in
+      2. Click the **Gear** icon in the top-right corner and select **Email Settings**
+      3. Click **Mail** in the left menu, then click **Advanced Settings**
+      4. Select **Override Security Filters**
+      5. Uncheck **Enable Spam filtering** *(or uncheck **Automatically move spam and potentially harmful messages to the Spam folder**)* and save your changes
+  - type: markdown
+    compact: true
+    content: |
+      ## Similar guides 📚
 
-      ### **Change Spam Filter Preferences**
+      If your `@comcast.net` email has already moved to Yahoo Mail, follow our Yahoo Mail guide instead:
 
+      - [How to whitelist in Yahoo Mail](/yahoo/)
+  - type: markdown
+    compact: true
+    content: |
+      ## For more help 🤔
 
-      1. [Sign into your Comcast / Xfinity Email
-      account](https://xfinityconnect.mail.comcast.net/) from a computer
+      **Receiving emails:** Visit Xfinity Support for guides on [upgrading `@comcast.net` email to Yahoo Mail](https://www.xfinity.com/support/articles/yahoo-email-migration-overview), [Xfinity spam filters and email blocking](https://www.xfinity.com/support/articles/spam-filters-and-email-blocking-new-experience), and [Xfinity Connect Email FAQs](https://www.xfinity.com/support/articles/xfinity-connect-email-faqs).
 
-      2. In **Xfinity Connect**, select the **Gear** icon on the top-right of
-      the navigation bar, then select **Settings**.
-
-         ![Navigation bar.](/images/guides/xfinity-7-how11365-11-15-16-01.png)
-      3. From the next menu on the left, select on **Advanced Settings**.
-
-         ![XFINITY Connect - Mail dropdown with Advanced Settings highlighted.](/images/guides/xfinity-8-how11365-8172020-01.png)
-      4. Select the **Override Security Filters** option
-
-         ![Spam Filtering options.](/images/guides/xfinity-9-how11365-7-8-2020-1.jpg)
-      5. Remove the check mark next to **Enable Spam filtering**
-
-         ![Spam Filtering option with](/images/guides/xfinity-10-how11365-8172020-02.png)
-
-      This will disable all spam filtering and send all messages--spam,
-      malicious, or legitimate--to your inbox.
+      **Sending emails:** If you send emails to Xfinity or Comcast users and need delivery guidance, visit the [Comcast / Xfinity Postmaster](https://spa.xfinity.com/help/postmaster) page.
   - type: snippet
     reference: guide-feedback
 ---

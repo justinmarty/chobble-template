@@ -1,148 +1,119 @@
 ---
-name: How to white list in iiNet Webmail
-meta_title: How to white list in iiNet Webmail
-meta_description: Email is an essential communication tool and nearly everyone
-  has an email address (or two), but it's ubiquitous nature makes it a popular
-  target for...
+name: How to whitelist in iiNet Webmail (updated for 2026)
+meta_title: How to whitelist in iiNet Webmail (updated for 2026)
+meta_description: Learn how to whitelist a sender in iiNet Webmail (now hosted by The Messaging Company) using your Allow List, Email rules, Contacts, and Not Spam.
 permalink: /iinet/
 blocks:
   - type: include
     file: sender-banner.html
   - type: split-html
     compact: true
-    content: >-
-      # How to white list in iiNet Webmail
+    content: |
+      # How to whitelist in iiNet Webmail (updated for 2026)
 
+      iiNet moved its `@iinet.net.au` mailboxes (along with `@westnet.com.au`, `@internode.on.net`, and `@ozemail.com.au`) to **The Messaging Company**. Automatic spam filtering can still catch wanted messages by mistake, so adding a trusted sender to your **Allow List** (also called a whitelist or safe sender list) helps keep their emails in your inbox.
 
-      Email is an essential communication tool and nearly everyone has an email
-      address (or two), but it's ubiquitous nature makes it a popular target for
-      unsolicited marketing messages, also known as **spam**. To combat this,
-      email providers utilize sophisticated filters that attempt to sort the
-      legitimate email
-      ([ham](https://cwiki.apache.org/confluence/display/SPAMASSASSIN/Ham)) from
-      the unwanted messages (spam).
-
-
-      Spam filtering is an excellent tool email providers use to help manage the
-      unending flow of unwanted email messages sent every day. Often, this
-      process happens silently behind the scenes, but the process can become
-      very apparent when you don’t receive a message you need. As good as spam
-      filters are, mistakes can be made.
-
-
-      To keep your inbox clean from unwanted emails and to help protect you
-      against malicious messages, [iiNet](http://talktalk.net/) has various
-      spam-fighting methods. However, if you're finding messages in spam that
-      you'd rather see in your inbox, there's a couple things you can do to help
-      train the iiNet spam filters to route those messages to your inbox in the
-      future, such as adding a sender to your contacts, moving desired messages
-      to your inbox, and as a final resort, changing an email setting to send
-      all email to your inbox (spam or not.  We'll discuss these in more detail
-      below.
-    figure_html: <nav class="table-of-contents" data-toc-levels="2,3"><h2
-      class="toc-title">On this page</h2></nav>
+      Follow the steps below **on a computer** or **on a mobile device** using your full email address and Messaging Company password so emails from <strong data-sender-placeholder>the sender's email address</strong> reach your inbox. Adding the sender to your **Allow List** is the strongest option.
+    figure_html: <nav class="table-of-contents" data-toc-levels="2,3"><h2 class="toc-title">On this page</h2></nav>
   - type: markdown
     compact: true
-    content: >-
-      ## Move desired messages out of spam
+    content: |
+      ## Add the sender to your Allow List ⭐
 
+      Email addresses and domains on your **Allow / Block Lists** in The Messaging Company Webmail bypass automatic spam filtering so future messages arrive in your inbox.
 
-      1. Log in to your [iiNet Webmail](https://webmail.iinet.net.au/) account
+      ### On a computer 💻
 
-      2. Select Email
+      Allow and Block list settings are managed in Webmail on a computer (or in your phone's web browser, not in third-party mail apps).
 
-      3. Select the **Spam** folder from the left column
-
-         ![iiNet Email Spam folder](/images/guides/iinet-1-screenshot-2021-01-19-at-8-35-07-pm.png)
-      4. Find the desired message, then click and drag the message to the
-      **Inbox** folder at the top of the left column
+      1. Open [The Messaging Company Webmail](https://webmail.themessagingco.com.au/) (or [iiNet Webmail](https://webmail.iinet.net.au/)) on your computer and sign in with your full email address
+      2. Click the **App Selector** icon in the top-left corner and select **Settings**
+      3. Select **Mail**
+      4. Scroll down to **Allow / Block Lists** and click **EDIT**
+      5. Under **Allow email addresses**, enter <strong data-sender-placeholder>the sender's email address</strong> (or a domain such as `example.com`, pressing **Enter** after each entry)
+      6. Click **SAVE**
   - type: markdown
     compact: true
-    content: >-
-      ## Add the sender to your contacts
+    content: |
+      ## Create or check Email rules ⚙️
 
+      Custom **Email rules** let you sort incoming messages into your **Inbox**, or check whether an existing rule is moving or deleting emails from a trusted sender by mistake.
 
-      You can use this method to white list a sender when you really want to be
-      sure their messages don't go to spam.
+      ### On a computer 💻
 
+      Email rules are managed in Webmail on a computer (not in third-party phone mail apps).
 
-      **From a desktop/laptop computer**
-
-
-      1. Log in to your [iiNet Webmail](https://webmail.iinet.net.au/) account
-
-      2. Select **Email**
-
-      3. Select the **New** button, then select **New Contact** from the
-      drop-down menu
-
-         ![iiNet Add Contact step 1](/images/guides/iinet-2-iinet-new-contact.png)
-      4. **Enter the sender's information** in each field as desired; at
-      minimum, you'll need to enter a **First Name** and an **Email Address**
-
-      5. Select the **Save Contact**
-
-
-      **From a mobile device**
-
-
-      1. Log in to your [iiNet Webmail](https://webmail.iinet.net.au/) account
-
-      2. From your email Inbox, select the **Home** button at the top
-
-         ![iiNet add contact step 1](/images/guides/iinet-3-iinet-mobile-add-contact1.png)
-      3. Select the **Contacts** icon at the bottom left
-
-         ![iiNet add contacts - select contacts](/images/guides/iinet-4-iinet-mobile-add-contact2.png)
-      4. Your contacts are sorted into groups. Select **Personal** if you don't
-      have some other group you want to use.
-
-      5. Select the **New contact icon** at the bottom right
-
-         ![iiNet add contact - select new contact](/images/guides/iinet-5-iinet-mobile-add-contact3.png)
-      6. Enter the sender's information in each field as desired; at minimum,
-      you'll need to enter a **First Name** and an **Email Address**.
-
-      7. Select the **Save** button at the top right
-
-
-      Final resort: Tag spam and deliver to your Inbox
-
-
-      The default spam filter setting automatically sends suspected spam
-      messages to your Spam folder. You can change the setting to "tag"
-      suspected messages and then have those messages delivered to your inbox.
-
-
-      1. **Log in** to your [iiNet Toolbox](https://toolbox3.iinet.net.au/)
-
-      2. Select **My Products** > **Email**
-
-      3. Go to your **Email Settings**
-
-      4. Go to **Email AntiSpam Filter** options
-
-      5. Under **Filter Options** change the option to **tag**
-
-         ![iiNet spam filter setting](/images/guides/iinet-6-iinet-tag-messages.png)
-      6. Select **Submit**
-
-
-      Suspected spam messages will no longer be sent to spam, but tagged and
-      sent to your inbox instead. Tagged messages will have "iiSpam" in the
-      subject line.
+      1. Sign in to [The Messaging Company Webmail](https://webmail.themessagingco.com.au/) on your computer
+      2. Click the **App Selector** icon in the top-left corner and select **Settings**
+      3. Select **Mail**, then open **Email rules**
+      4. Review your existing rules and click the **Delete** trash icon next to any rule that blocks or moves <strong data-sender-placeholder>the sender's email address</strong>
+      5. To route future emails from that sender directly to your inbox, add a new rule matching <strong data-sender-placeholder>the sender's email address</strong>
+      6. Set the rule action to move matching emails to **Inbox**
+      7. Click **SAVE**
   - type: markdown
     compact: true
-    content: >-
-      ## For more help
+    content: |
+      ## Add the sender to your Contacts 👤
 
+      Saving a sender to your Webmail **Contacts** keeps their details handy and supports reliable delivery to your inbox.
 
-      **Receiving**
+      ### On a computer 💻
 
+      1. Sign in to [The Messaging Company Webmail](https://webmail.themessagingco.com.au/) on your computer
+      2. Click the **App Selector** icon in the top-left corner and select **Contacts**
+      3. Click **NEW CONTACT**
+      4. Enter the sender's name and <strong data-sender-placeholder>the sender's email address</strong>
+      5. Click **SAVE**
 
-      If you need more help **receiving email messages** as a iiNet Webmail
-      user, visit the [iiNet Customer support
-      site](https://www.iinet.net.au/customers/).
+      ### On a phone or tablet 📱
+
+      1. Open [The Messaging Company Webmail](https://webmail.themessagingco.com.au/) in your phone or tablet browser and sign in
+      2. Tap the **App Selector** icon in the top-left corner and tap **Contacts**
+      3. Tap the **Add** plus (`+`) button in the bottom-right corner
+      4. Enter the sender's name and <strong data-sender-placeholder>the sender's email address</strong>
+      5. Tap **SAVE**
+  - type: markdown
+    compact: true
+    content: |
+      ## Check your Block List ⛔
+
+      If emails from a trusted sender never arrive in your inbox or **Spam** folder, check that their address was not added to **Block email addresses** by mistake.
+
+      ### On a computer 💻
+
+      1. Sign in to [The Messaging Company Webmail](https://webmail.themessagingco.com.au/) on your computer
+      2. Click the **App Selector** icon in the top-left corner and select **Settings**
+      3. Select **Mail**
+      4. Scroll down to **Allow / Block Lists** and click **EDIT**
+      5. Under **Block email addresses**, check for <strong data-sender-placeholder>the sender's email address</strong> and remove it if listed
+      6. Click **SAVE**
+  - type: markdown
+    compact: true
+    content: |
+      ## Mark an email as Not Spam ✅
+
+      If a wanted email already landed in your **Spam** folder, moving it back to your inbox rescues that message and helps train the spam filter. Check your **Spam** folder regularly so wanted emails are not permanently removed.
+
+      ### On a computer 💻
+
+      1. Sign in to [The Messaging Company Webmail](https://webmail.themessagingco.com.au/) on your computer
+      2. Click **Spam** in the left folder menu
+      3. Select the email you want to keep
+      4. Click the **Not-Spam** icon in the top-right corner of the message (or drag it to **Inbox**)
+
+      ### On a phone or tablet 📱
+
+      1. Open [The Messaging Company Webmail](https://webmail.themessagingco.com.au/) in your phone or tablet browser (or open the **Spam** folder in your device's mail app)
+      2. Open the **Spam** folder and tap the email you want to keep
+      3. Tap **Not-Spam** or move the message back to your **Inbox**
+  - type: markdown
+    compact: true
+    content: |
+      ## For more help 🤔
+
+      **Receiving emails:** For help with migrated iiNet, Westnet, Internode, or OzEmail mailboxes, visit [The Messaging Company Support](https://support.themessaging.co/).
+
+      **Sending emails:** If you send emails to iiNet or The Messaging Company addresses and run into delivery blocks, contact [The Messaging Company Support](https://support.themessaging.co/) with the email delivery details, full delivery error message, timestamps, and sending server IP address.
   - type: snippet
     reference: guide-feedback
 ---

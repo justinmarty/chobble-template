@@ -1,51 +1,68 @@
 ---
-name: Email senders
-meta_title: Email senders
-meta_description: Share Whitelist.Guide with your recipients and use the ?sender= URL parameter to insert your sending email address directly into our guides.
+name: For Newsletters, Apps & Businesses
+meta_title: Whitelist Links for Newsletters & Apps - Whitelist Guide
+meta_description: Help subscribers and customers keep your emails out of spam with free, plain-English whitelist guides customized for your sending email address.
 permalink: /senders/
 eleventyNavigation:
-  key: Email senders
+  key: 📨 Email senders
   order: 2
 blocks:
   - type: hero
     compact: true
     content: |
-      # Email senders
+      # Help Your Readers & Customers Keep Your Emails in the Inbox
 
-      Help your recipients keep your marketing and transactional messages out of their spam folder.
+      Free, plain-English safelisting guides for newsletters, apps, online stores, and organizations—automatically customized with your sending email address.
+  - type: features
+    compact: true
+    reveal: false
+    intro_content: |
+      ## Why link to Whitelist Guide instead of official provider docs?
+
+      Whether you send a daily newsletter, password-reset links, order receipts, or member updates, asking people to "whitelist our email" only works if they can actually follow the steps.
+    items:
+      - icon: "✨"
+        name: Simplified, validated & ranked
+        description: Not a copy of provider help pages. We test how each spam filter really works, strip out technical jargon, and put the strongest, easiest method first.
+      - icon: "🎯"
+        name: Customized with your address
+        description: Add `?sender=` to your link and your exact sending address appears right inside every step with a one-tap **Copy** button—driving higher completion and inbox delivery.
+      - icon: "🔄"
+        name: 39+ providers, zero maintenance
+        description: Email menus, mobile apps, and ISP platforms change constantly. Share one link and we keep Gmail, Outlook, Yahoo, iCloud, Proton, Tuta, Comcast, AT&T, and 30+ more up to date.
   - type: markdown
+    compact: true
     content: |
-      If your organization sends marketing campaign or transaction email, use Whitelist.Guide to provide easy-to-follow instructions to your customers to help ensure your messages make it to the inbox. Our guides are kept updated as providers change the process and better methods are added when discovered.
+      ## 1. Create your personalized whitelist link
 
-      Use the HTML code snippet below in your email messages to provide a web link your customers can follow to read our guides.
-  - type: code-block
-    filename: whitelist-link.html
-    language: html
-    code: |
-      <p>To ensure you receive our messages, <a href="https://whitelist.guide/" target="_blank" rel="noopener">add us to your email contacts or whitelist</a>.</p>
-  - type: markdown
-    content: |
-      ## Use a custom URL to insert your sending email address into our guides
-
-      Use our URL parameter when sending your customers to Whitelist.Guide to have your specific sending email address appear in our guides.
-
-      ### Custom email address URL parameter
+      Add `?sender=` followed by the email address you send from (or an entire domain such as `@yourdomain.com`) to the end of any Whitelist Guide URL:
 
       ```text
-      https://whitelist.guide/?sender=sender@domain.com
+      https://whitelist.guide/?sender=hello@yourdomain.com
       ```
 
-      Replace `sender@domain.com` with the email address you use to send email to your customers and it will appear in our guides!
+      If your signup form or email platform already detects a recipient's mailbox provider, you can also link straight to that guide—for example, `https://whitelist.guide/gmail/?sender=hello@yourdomain.com`.
 
-      ### Example
+      ### How your address appears inside every guide
 
-      **Without custom email address replacement parameter**:
+      **Without `?sender=`:**
 
-      > Step #4: In the email address field, enter **the sender's email address**
+      > Step #4: Enter **the sender's email address**
 
-      **With custom email address replacement parameter**:
+      **With `?sender=hello@yourdomain.com`:**
 
-      > Step #4: In the email address field, enter **sender@domain.com**
+      > Step #4: Enter **`hello@yourdomain.com`** *(with a one-tap **Copy** button, plus a banner at the top of the page confirming the guide is customized for your address)*
 
-      Live example: [See the Gmail instruction page with the email address set to "sender@domain.com"](/gmail/?sender=sender@domain.com).
+      [Preview the live Gmail guide customized for `hello@yourdomain.com` →](/gmail/?sender=hello@yourdomain.com)
+  - type: code-block
+    compact: true
+    reveal: false
+    intro_content: |
+      ## 2. Drop a ready-made HTML snippet into your emails or signup page
+
+      Paste this raw HTML snippet into your welcome email, newsletter footer, or "Check your inbox" confirmation page (replace `hello@yourdomain.com` with your sending address):
+    filename: welcome-email-snippet.html
+    language: html
+    code: |
+      <p>Want to make sure our emails always reach your inbox? <a href="https://whitelist.guide/?sender=hello@yourdomain.com" target="_blank" rel="noopener">Follow this quick 30-second guide to add us as a safe sender</a>.</p>
 ---

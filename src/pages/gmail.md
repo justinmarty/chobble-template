@@ -1,7 +1,7 @@
 ---
-name: How to white list in Gmail (updated for 2024)
-meta_title: How to white list in Gmail (updated for 2024)
-meta_description: Step-by-step instructions to add a sender to Google Contacts, create a Never Send to Spam filter, and mark messages as Not Spam in Gmail.
+name: How to whitelist in Gmail (updated for 2026)
+meta_title: How to whitelist in Gmail (updated for 2026)
+meta_description: Learn how to whitelist a sender in Gmail using Never Send to Spam filters, Google Contacts, Blocked Addresses, and Not Spam so emails reach your inbox.
 permalink: /gmail/
 blocks:
   - type: include
@@ -9,78 +9,109 @@ blocks:
   - type: split-html
     compact: true
     content: |
-      # How to white list in Gmail (updated for 2024)
+      # How to whitelist in Gmail (updated for 2026)
 
-      We all have an email account (or maybe a few), right? Email's super handy for keeping in touch, but Gmail's spam filters sometimes get a bit overprotective and block emails you actually want to see.
+      Gmail (including `@gmail.com`, `@googlemail.com`, and Google Workspace accounts) uses automatic spam filters that sometimes catch wanted messages by mistake. Creating a **Never send it to Spam** filter or adding a sender to **Google Contacts** acts as your Gmail allowlist (often called a whitelist or safe sender setting).
 
-      Don't worry — The Whitelist Guide has got your back. Below are simple steps you can follow **on a computer** or **in the mobile app** to keep important messages landing right where they belong: in your inbox.
+      Follow the steps below **on a computer** or **on your phone or tablet** so messages from <strong data-sender-placeholder>the sender's email address</strong> land in your inbox. Creating a Gmail filter is the strongest option.
     figure_html: <nav class="table-of-contents" data-toc-levels="2,3"><h2 class="toc-title">On this page</h2></nav>
+  - type: callout
+    variant: info
+    icon: hugeicons:information-circle
+    compact: true
+    name: Selected TELUS Webmail?
+    content: TELUS Webmail (`@telus.net`) is powered by Gmail. Sign in at [Gmail](https://mail.google.com/) (or through your usual TELUS webmail page) with your full `@telus.net` email address and follow the exact steps below.
   - type: markdown
     compact: true
     content: |
-      ## Add the sender to Google Contacts
+      ## Create a filter to keep emails out of Spam ⚙️
 
-      When you add a sender's email address to your contacts, it tells Google you want to receive email from that sender. This does not guarantee messages from them won't go to spam, but it is a quick way to help Gmail trust the sender. For the strongest option, see the filter steps below.
+      Creating a Gmail **Filter** with **Never send it to Spam** checked is the strongest way to whitelist a sender or an entire domain (such as `@example.com`), because it tells Gmail to override its automatic spam filter for matching messages.
 
-      ### On a computer
+      ### On a computer 💻
 
-      1. Open [Google Contacts](https://contacts.google.com/) on your computer
-      2. At the top-left corner, click **Create contact**
-      3. Enter the contact's information, including <strong data-sender-placeholder>the sender email address</strong>
-      4. Click **Save** at the bottom-right corner
+      Gmail only lets you create or edit filters on a computer (not in the Gmail mobile app).
 
-      ### On an Android phone or tablet
-
-      1. Open the **Contacts** app on your Android phone or tablet
-      2. At the bottom right, tap **Add**
-      3. Enter the contact's name and <strong data-sender-placeholder>email address</strong>
-      4. Make sure you save the contact to the right Gmail account by tapping the **Down arrow** next to your email account and picking that account
-      5. Tap **Save**
-  - type: markdown
-    compact: true
-    content: |
-      ## Create a filter to keep emails out of Spam
-
-      Gmail **Filters** let you tell Gmail never to send messages from a specific sender to your Spam folder. This is the closest thing Gmail has to a safe sender list or whitelist.
-
-      ### On a computer
-
-      Gmail only lets you create filters when using Gmail on a computer (not in the mobile app).
-
-      1. Open [Gmail](https://mail.google.com/) on your computer
-      2. In the **search box** at the top, click the **Show search options** icon (slider/down arrow) on the right side
-      3. In the **From** field, enter <strong data-sender-placeholder>the sender email address</strong>
+      1. Open [Gmail](https://mail.google.com/) on your computer and sign in
+      2. In the **Search mail** box at the top, click the **Show search options** slider icon on the right side
+      3. In the **From** field, enter <strong data-sender-placeholder>the sender's email address</strong> (or `@example.com` for an entire domain)
       4. Click **Create filter** at the bottom of the search box
-      5. Check **Never send it to Spam**
+      5. Check the box for **Never send it to Spam**
       6. Click **Create filter**
   - type: markdown
     compact: true
     content: |
-      ## Mark an email as Not Spam
+      ## Add the sender to Google Contacts 👤
 
-      If a wanted email has already landed in your Spam folder, moving it out teaches Gmail you want to receive emails from that sender in the future.
+      Saving a sender to **Google Contacts** tells Gmail you know and trust them. While it is not as absolute as a **Never send it to Spam** filter, it works on every device and gives Gmail a strong trust signal.
 
-      ### On a computer
+      ### On a computer 💻
 
-      1. Open [Gmail](https://mail.google.com/) on your computer
-      2. On the left menu, click **Spam** (if you don't see **Spam**, click **More** first to find it)
-      3. Click the email message you were looking for
-      4. At the top of the message, click **Not spam** to move it back to your inbox
+      1. Open [Google Contacts](https://contacts.google.com/) on your computer
+      2. Click **Create contact** in the top-left corner, then click **Create a contact**
+      3. Enter the sender's name and <strong data-sender-placeholder>the sender's email address</strong>
+      4. Click **Save**
 
-      ### In the Gmail mobile app
+      ### On an Android phone or tablet 📱
 
-      1. Open the **Gmail** app on your phone or tablet
-      2. Tap the **Menu** button (three lines) at the top left, then tap **Spam**
-      3. Tap the email message you want to rescue
-      4. At the top right or in the banner at the top of the message, tap **Report not spam**
+      1. Open the **Contacts** app on your Android phone or tablet
+      2. Tap the **Add** plus (`+`) button in the bottom-right corner
+      3. Enter the sender's name and <strong data-sender-placeholder>the sender's email address</strong>
+      4. Make sure the contact saves to the correct Gmail account by tapping the account dropdown arrow near the top if shown
+      5. Tap **Save**
+
+      ### On an iPhone or iPad 📱
+
+      1. Open [Google Contacts](https://contacts.google.com/) in your mobile browser (or open the **Contacts** app on your iPhone or iPad if your Google account contacts sync is turned on under **Settings** → **Apps** → **Contacts** → **Contacts Accounts**)
+      2. Tap **Create contact** (or the plus `+` icon)
+      3. Enter the sender's name and <strong data-sender-placeholder>the sender's email address</strong>
+      4. Tap **Save** (or **Done**)
   - type: markdown
     compact: true
     content: |
-      ## For more help
+      ## Check your Blocked addresses list ⛔
 
-      **Receiving emails:** If you need more help receiving email messages in Gmail, visit [Google's Gmail Help site](https://support.google.com/mail/).
+      If emails from a trusted sender keep going straight to **Spam** even after you add them to Contacts, check that you did not block them by mistake.
 
-      **Sending emails:** If you send emails and have trouble reaching Gmail recipients, visit [Gmail Postmaster Tools](https://www.gmail.com/postmaster/).
+      ### On a computer 💻
+
+      Blocked-address settings are managed in Gmail on a computer.
+
+      1. Open [Gmail](https://mail.google.com/) on your computer
+      2. Click the **Settings** gear icon in the top-right corner, then click **See all settings**
+      3. Click the **Filters and Blocked Addresses** tab at the top
+      4. Scroll to **The following email addresses are blocked** and look for <strong data-sender-placeholder>the sender's email address</strong>
+      5. If you see it listed, click **unblock** next to it and confirm **Unblock**
+  - type: markdown
+    compact: true
+    content: |
+      ## Mark an email as Not Spam ✅
+
+      If a wanted email already landed in your **Spam** folder, marking it as **Not spam** moves it back to your inbox and teaches Gmail to trust future messages from that sender. Gmail automatically deletes messages in **Spam** after 30 days, so check it regularly.
+
+      ### On a computer 💻
+
+      1. Open [Gmail](https://mail.google.com/) on your computer
+      2. Click **Spam** in the left folder list (click **More** first if **Spam** is hidden)
+      3. Open the email you were looking for
+      4. Click **Not spam** at the top of the message (or in the toolbar)
+
+      *Tip:* If emails arrive in your **Promotions** or **Updates** tab instead of **Primary**, drag one email onto the **Primary** tab on a computer and click **Yes** when Gmail asks if you want to do this for future messages.
+
+      ### In the Gmail mobile app 📱
+
+      1. Open the **Gmail** app on your phone or tablet
+      2. Tap the **Menu** three-line icon in the top-left corner, then tap **Spam**
+      3. Tap the email you want to keep
+      4. Tap **Report not spam** in the banner at the top of the message (or tap the **More** three-dot icon and choose **Report not spam**)
+  - type: markdown
+    compact: true
+    content: |
+      ## For more help 🤔
+
+      **Receiving emails:** Visit [Gmail Help](https://support.google.com/mail/) for more guidance on spam filters, contacts, and missing messages.
+
+      **Sending emails:** If you send emails to Gmail or Google Workspace users and need delivery guidance, visit [Gmail Postmaster Tools](https://postmaster.google.com/) and read Google's [Email Sender Guidelines](https://support.google.com/a/answer/81126).
   - type: snippet
     reference: guide-feedback
 ---
