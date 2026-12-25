@@ -20,7 +20,7 @@ blocks:
     icon: hugeicons:information-circle
     compact: true
     name: Selected a different email provider?
-    content: Many internet service providers, universities, and web hosts use **Zimbra** webmail under their own brand name. Sign in at your email provider's webmail login page on your computer and follow the steps below.
+    content: Many internet service providers, universities, and web hosts—including **DSL Extreme** (`dslextreme.com`), **Peak Internet** (`peak.org`), **TruVista** (`truvista.net`), and **Hartwell Telephone Company / HTC** (`hartcom.net`)—use **Zimbra** webmail under their own brand name. Sign in at your email provider's webmail login page on your computer and follow the steps below.
   - type: markdown
     compact: true
     content: |

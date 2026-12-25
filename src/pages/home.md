@@ -65,6 +65,9 @@ blocks:
       - image: providers/hevanet-webmail.png
         name: Hevanet Webmail
         link: /hevanet/
+      - image: providers/hover-mail.png
+        name: Hover Mail
+        link: /hover/
       - image: providers/hotmail.png
         name: Hotmail
         link: /outlook/
@@ -107,6 +110,9 @@ blocks:
       - image: providers/protonmail.png
         name: ProtonMail
         link: /protonmail/
+      - image: providers/qq-mail.png
+        name: QQ Mail
+        link: /qq/
       - image: providers/reagan-email.jpg
         name: Reagan Email
         link: /reagan/

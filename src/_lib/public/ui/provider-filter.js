@@ -21,6 +21,7 @@ const PROVIDER_KEYWORDS = frozenObject({
   "/gmail/": "gmail.com googlemail.com telus.net telus google workspace",
   "/godaddy/": "godaddy.com secureserver.net microsoft 365 office 365",
   "/hevanet/": "hevanet.com emailmaniacs.com",
+  "/hover/": "hover.com hover mail tucows opensrs hostedemail.com",
   "/icloud/": "icloud.com me.com mac.com apple",
   "/iinet/":
     "iinet.net.au westnet.com.au internode.on.net ozemail.com.au themessaging.co themessagingco.com.au the messaging company",
@@ -38,6 +39,7 @@ const PROVIDER_KEYWORDS = frozenObject({
   "/private-email/": "namecheap privateemail.com",
   "/protonmail/": "proton.me protonmail.com pm.me proton",
   "/ptd/": "ptd.net penteledata penteldata",
+  "/qq/": "qq.com qq mail tencent vip.qq.com foxmail.com",
   "/reagan/": "reagan.com",
   "/seznam-en/": "seznam.cz email.cz post.cz",
   "/seznam/": "seznam.cz email.cz post.cz",
@@ -53,7 +55,8 @@ const PROVIDER_KEYWORDS = frozenObject({
   "/xfinity/": "comcast.net xfinity.com",
   "/yahoo/":
     "yahoo.com ymail.com rocketmail.com att.net sbcglobal.net bellsouth.net pacbell.net swbell.net frontier.com frontiernet.net",
-  "/zimbra/": "zimbra",
+  "/zimbra/":
+    "zimbra dslextreme.com dslextreme dsl extreme peak.org peak internet truvista.net truvista hartcom.net hartcom hartwell htc",
   "/zoho/": "zoho.com zohomail.com",
 });
 
